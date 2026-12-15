@@ -6,7 +6,9 @@ That assumption has already broken, one field at a time, and each break was file
 
 **This programme's claim is that they are one structure, and that the structure is measurable. [H]**
 
-That is a bet, not a result, and it is marked as one everywhere. Here is how to lose it: exhibit a bounded observer — any system with a finite record — whose two effects add rather than saturate in its own units, or a finite path from its position to zero error. Either one closes the programme.
+That is a bet, not a result, and it is marked as one everywhere.
+
+What is proved, and checked by machine, is narrower and exact. If changes to a quantity combine continuously, in a way that does not depend on grouping, with more always giving more, and with a resting state inside its range, then the quantity has a ruler of its own on which combining is plain adding, and on that ruler both ends sit at infinity. What is bet is that the quantities that matter in these fields meet those four conditions. Here is how to lose it: take one and show that the order of two changes matters, or that a larger change sometimes leaves it no further along, or that an end is reached in finitely many steps. [Every claim, with its mark and its way to lose](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md).
 
 If it holds, every bounded system in every field is described by the same three measurements: **margin**, how much room is left before an edge; **return rate**, how fast it comes back from a small push while it still can; and **fibre**, which answers are fixed by the record it holds.
 
@@ -26,7 +28,7 @@ Daniel John Murray · [ORCID 0009-0005-1794-5945](https://orcid.org/0009-0005-17
 | **IDA — which measurement changes the action** | **[D]** | **[H]** added value not established | A calibrated signal and an independently scored outcome |
 | **TAO — where to look next, and when to stop** | **[D]** | **[F]** as a surface veto | Tasks whose hidden state is deep enough to matter |
 
-The cancer door is the one asking for something. A cell under oxidative stress has a point of no return, and the claim is that three recovery rates measured on the safe side fix how much of the rescue window is left, with nothing fitted. The relations are proved in Lean 4 — [`formal/`](https://github.com/thantiklermcirony/bounded-observer/tree/main/formal), 150 theorems, no `sorry`, rebuilt by CI on every change. No laboratory has run it. [Read the door](https://github.com/thantiklermcirony/bounded-observer#1-cancer-how-much-time-is-left-h).
+The cancer door is the one asking for something. A cell under oxidative stress has a point of no return, and the claim is that three recovery rates measured on the safe side fix how much of the rescue window is left, with nothing fitted. The relations are proved in Lean 4 — [`formal/`](https://github.com/thantiklermcirony/bounded-observer/tree/main/formal), 320 theorems across two libraries, no `sorry`, rebuilt by CI on every change. That a system can be pushed past a tipping point and still come back was [shown by others first](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/prior-arrivals.md); what is claimed here is the border written in three measured rates, and that a living cell obeys it. No laboratory has run it. [Read the door](https://github.com/thantiklermcirony/bounded-observer#1-cancer-how-much-time-is-left-h).
 
 ## How claims are marked
 
@@ -37,7 +39,7 @@ The cancer door is the one asking for something. A cell under oxidative stress h
 | **[H]** | An open bet, with a fixed test and a stated way to lose. |
 | **[F]** | A falsified extension — proposed here, tested, ruled out, and kept visible under its own name. |
 
-Four extensions are currently in the **[F]** room, including one of this programme's own AI predictions. A failed test stays failed; a reason it may have been the wrong test is logged beside it as a new bet, and buys nothing until it is run. [The record](https://github.com/thantiklermcirony/bounded-observer#the-record).
+Five extensions are currently in the **[F]** room, including one of this programme's own AI predictions. A failed test stays failed; a reason it may have been the wrong test is logged beside it as a new bet, and buys nothing until it is run. [The record](https://github.com/thantiklermcirony/bounded-observer#the-record).
 
 ---
 

@@ -1,65 +1,66 @@
-<div align="center">
+![The Bounded Observer](.github/profile-banner.png)
 
-# The Bounded Observer
+Science is mostly written as though the observer could stand outside the system: an unlimited ruler, perfect memory, no cost to measuring, a flat world read from the outside in.
 
-**Daniel John Murray · Science from within.**
+That assumption has already broken, one field at a time, and each break was filed as a local peculiarity. Measurement in quantum mechanics. Simultaneity in relativity. The thermodynamic cost of erasing a single bit. The limits Gödel and Turing set on what a formal system can settle about itself. Critical slowing down before a tipping point. Confident hallucination in language models.
 
-<a href="https://thantiklermcirony.github.io/bounded-observer/project.html"><img src="https://raw.githubusercontent.com/thantiklermcirony/bounded-observer/main/site/observer-hero.png" alt="A finite observer inside a bounded field of observation, with paths leading toward an unreachable horizon" width="1100" /></a>
+**This programme's claim is that they are one structure, and that the structure is measurable. [H]**
 
-### [Explore the project →](https://thantiklermcirony.github.io/bounded-observer/project.html)
+That is a bet, not a result, and it is marked as one everywhere. Here is how to lose it: exhibit a bounded observer — any system with a finite record — whose two effects add rather than saturate in its own units, or a finite path from its position to zero error. Either one closes the programme.
 
-**[Play Inside — a constructed observer world →](https://thantiklermcirony.github.io/bounded-observer/inside.html)**
+If it holds, every bounded system in every field is described by the same three measurements: **margin**, how much room is left before an edge; **return rate**, how fast it comes back from a small push while it still can; and **fibre**, which answers are fixed by the record it holds.
 
-[Working lab](https://github.com/thantiklermcirony/bounded-observer/blob/main/LAB.md) · [Research board](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/research-board.md) · [Current papers](https://github.com/thantiklermcirony/bounded-observer/tree/main/papers) · [Six-gate walk](https://thantiklermcirony.github.io/bounded-observer/) · [Canonical source](https://github.com/thantiklermcirony/bounded-observer)
+**[Enter the observatory →](https://github.com/thantiklermcirony/bounded-observer)**
 
-</div>
+Daniel John Murray · [ORCID 0009-0005-1794-5945](https://orcid.org/0009-0005-1794-5945)
 
-## The Bounded Observer
+---
 
-A research programme about what an observer can record, read, retain, combine and change.
+## Three doors
 
-**UHL** supplies the operational geometry of positive records and bounded normalized readings under named premises. **SIH** studies regularity and concentration in specified field models. The common library closes the declared finite complex record operations into a loop; its branches identify the measurements, dynamics and tests needed in their subjects.
+![Cancer, IDA, TAO](.github/doors.png)
 
-| Branch | Work |
+| Door | Mathematics | Evidence | Waiting on |
+| :--- | :--- | :--- | :--- |
+| **Cancer — the rescue window** | **[P]** machine-checked in Lean 4 | **[H]** untested in living cells | One laboratory able to follow recovery in living cells |
+| **IDA — which measurement changes the action** | **[D]** | **[H]** added value not established | A calibrated signal and an independently scored outcome |
+| **TAO — where to look next, and when to stop** | **[D]** | **[F]** as a surface veto | Tasks whose hidden state is deep enough to matter |
+
+The cancer door is the one asking for something. A cell under oxidative stress has a point of no return, and the claim is that three recovery rates measured on the safe side fix how much of the rescue window is left, with nothing fitted. The relations are proved in Lean 4 — [`formal/`](https://github.com/thantiklermcirony/bounded-observer/tree/main/formal), 150 theorems, no `sorry`, rebuilt by CI on every change. No laboratory has run it. [Read the door](https://github.com/thantiklermcirony/bounded-observer#1-cancer-how-much-time-is-left-h).
+
+## How claims are marked
+
+| Mark | Meaning |
+| :--- | :--- |
+| **[P]** | Proved under stated premises, or machine-checked. It says nothing about the world until a system is shown to meet those premises. |
+| **[D]** | Derived, awaiting an independent check. |
+| **[H]** | An open bet, with a fixed test and a stated way to lose. |
+| **[F]** | A falsified extension — proposed here, tested, ruled out, and kept visible under its own name. |
+
+Four extensions are currently in the **[F]** room, including one of this programme's own AI predictions. A failed test stays failed; a reason it may have been the wrong test is logged beside it as a new bet, and buys nothing until it is run. [The record](https://github.com/thantiklermcirony/bounded-observer#the-record).
+
+---
+
+## Where the work lives
+
+| Repository | What it holds |
 | --- | --- |
-| Physics and SIH | Record geometry, light, composition, fields, matter, gravity and state selection |
-| IDA | Measurement and intervention research; IDA Live and StateAtlas |
-| Arc Virtual Cell Challenge | Framework-led cellular predictor, official competition results and development |
-| Observatory cell-response flights | Earlier frozen trials (Flights 01 and 02) and their failed success gates |
-| Living systems | Hormesis, redox, recovery, population and pharmacological models |
-| Scientific AI | Evidence, retained warrant, dependency-aware memory and engineering |
-| Arithmetic | Exact projection and refinement, with separate approximation questions |
-| Evidence and decisions | Domain-specific research and its retained source history |
+| **[bounded-observer](https://github.com/thantiklermcirony/bounded-observer)** | The entrance. Current mathematics, the Lean proofs, the branch registry, the claim-by-claim record. |
+| [wake](https://github.com/thantiklermcirony/wake) | The bounded-observer AI experiment and the TAO scoring record. Forecasts committed before each run. |
+| [empirical-architecture](https://github.com/thantiklermcirony/empirical-architecture) | Earlier foundations, manuscripts, theory atlas, proofs and executable certificates. |
+| [empirical-observatory](https://github.com/thantiklermcirony/empirical-observatory) | Laboratory software, experiments, data routes and frozen results, failures included. |
+| [ida-stateatlas](https://github.com/thantiklermcirony/ida-stateatlas) | The StateAtlas measurement instrument. |
+| [boundedness-atlas](https://github.com/thantiklermcirony/boundedness-atlas) | The earlier public synthesis and its source history. |
 
-The non-neural, rule-based **31-EchoFull** competition predictor recorded a validation-panel leaderboard entry rank of **221 of 1,416 entries** and overall challenge score **0.2102**, observed on 10 October 2026. This is a dated validation result, not a final standing. [Method and dated evidence](https://github.com/thantiklermcirony/bounded-observer/tree/main/branches/vcc). Later variants and the earlier laboratory are separately recorded.
+## Dated results
 
-The current capstone and supporting library were received by SSRN on 13 October 2026 and await completeness review. [Capstone PDF](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/library-2026-10-12/pdf/capstone.pdf) · [SSRN record](https://papers.ssrn.com/abstract=7603080) · [Publication receipt and correction links](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/PUBLICATION_STATUS_2026-10-13.md)
+Published, model-specific: [hormesis in *Dose-Response*](https://doi.org/10.1177/15593258261469171) and [glutathione homeostasis in *Redox Biochemistry and Chemistry*](https://doi.org/10.1016/j.rbc.2026.100084). The redox paper distinguishes kinetic calibration from a prospective cancer prediction. The hormesis paper's unrestricted necessity, universal-peak and finite-amplitude claims are withdrawn in the author's [mathematical amendment](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/library-2026-10-12/pdf/hormesis_amendment.pdf) and [proposed correction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/library-2026-10-12/pdf/hormesis_corrigendum.pdf) — a proposal, not an issued journal corrigendum.
 
-## Components and history
+In review: the rescue-window paper, `ARRES-D-26-00128`, second round at *Advances in Redox Research*.
 
-The [canonical project](https://github.com/thantiklermcirony/bounded-observer) connects the [earlier foundations](https://github.com/thantiklermcirony/empirical-architecture), [laboratory](https://github.com/thantiklermcirony/empirical-observatory), [StateAtlas application](https://github.com/thantiklermcirony/ida-stateatlas) and [earlier public synthesis](https://github.com/thantiklermcirony/boundedness-atlas). Their original code, data, manuscripts and failed comparisons retain their histories.
+The capstone and supporting library were received by SSRN on 13 October 2026 and await completeness review. [Capstone PDF](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/library-2026-10-12/pdf/capstone.pdf) · [SSRN record](https://papers.ssrn.com/abstract=7603080) · [publication receipt](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/PUBLICATION_STATUS_2026-10-13.md)
 
-<details>
-<summary><strong>The earlier six-gate entrance</strong></summary>
-
-An observer with finite access cannot see everything about the world it measures. What must it remember to predict what happens next? Which actions remain useful before a boundary is reached? **The Bounded Observer** follows those questions through six gates: access, state, action, chart and boundary, geometry, and prediction.
-
-The [public site](https://thantiklermcirony.github.io/bounded-observer/) makes the models explorable through twelve interactive demonstrations. The [repository](https://github.com/thantiklermcirony/bounded-observer) holds the assumptions, capstone manuscript, executable checks, IDA Live prototype and claim-by-claim atlas. Each claim carries a status and a next test, so a mathematical consequence, a simulation, an empirical result and an open hypothesis remain distinct.
-
-The central composition result is conditional: continuous, associative, strictly monotone composition with a neutral state admits an additive coordinate with a bound at an unreachable horizon. Boundedness by itself does **not** establish that law for every system, a particular geometry, or a general biological prediction.
-
-| Start here | What you can inspect |
-|---|---|
-| [Inside experience](https://thantiklermcirony.github.io/bounded-observer/inside.html) | Move, look and zoom in a constructed world; test what a single reading loses, chase a chart horizon and carry a compass around a loop. |
-| [Interactive site](https://thantiklermcirony.github.io/bounded-observer/) | Six gates and twelve demonstrations with their mathematical or empirical status shown. |
-| [Evidence atlas](https://thantiklermcirony.github.io/bounded-observer/evidence.html) | Claim status, scope, sources, limitations and next tests. |
-| [Research library](https://thantiklermcirony.github.io/bounded-observer/library.html) | The earlier 41-record manuscript inventory and prediction ledger, mapped into the six gates with dated source receipts. |
-| [Laboratories](https://thantiklermcirony.github.io/bounded-observer/labs.html) | Earlier experiments, negative results, instruments and the next tests they require. |
-| [Frozen capstone v2.1](https://github.com/thantiklermcirony/bounded-observer/tree/main/papers/capstone) | *Bounded Composition and Its Horizons*, with figures and the assumptions behind the result. |
-| [Code and checks](https://github.com/thantiklermcirony/bounded-observer/tree/main/toolkit) | Reproducible implementations and tests of the stated mathematics. |
-| [IDA Live](https://thantiklermcirony.github.io/bounded-observer/ida.html) | An experimental instrument; physiological validity and added predictive value remain open. |
-
-</details>
+The non-neural, rule-based **31-EchoFull** predictor recorded a validation-panel leaderboard rank of **221 of 1,416 entries**, overall score **0.2102**, observed on 10 October 2026 in the Arc Virtual Cell Challenge. A dated validation result, not a final standing. [Method and evidence](https://github.com/thantiklermcirony/bounded-observer/tree/main/branches/vcc).
 
 <details>
 <summary><strong>Earlier programme, research records and contributions</strong></summary>
@@ -74,12 +75,29 @@ The earlier work remains available as a source record. The [Boundedness Atlas](h
 - [Active Context](https://github.com/thantiklermcirony/empirical-observatory/tree/main/automation/active-context) is a runnable diagnostic. Its first comparison did not establish superiority over conventional dependency checking.
 - [IDA / StateAtlas](https://github.com/thantiklermcirony/ida-stateatlas) preserves measurement and intervention prototypes. Hardware validity and useful added physiological prediction remain open.
 
-Published model-specific results: [Hormesis, *Dose-Response*](https://doi.org/10.1177/15593258261469171) and [Glutathione homeostasis, *Redox Biochemistry and Chemistry*](https://doi.org/10.1016/j.rbc.2026.100084). The redox paper distinguishes kinetic calibration from a prospective cancer prediction. The hormesis paper's unrestricted necessity, universal-peak and finite-amplitude claims are withdrawn in the author's [mathematical amendment](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/library-2026-10-12/pdf/hormesis_amendment.pdf) and [proposed correction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/library-2026-10-12/pdf/hormesis_corrigendum.pdf); the proposal is not an issued journal corrigendum.
-
 Engineering contribution records: [Ray Serve](https://github.com/ray-project/ray/pull/66039), [NeuroGym](https://github.com/neurogym/neurogym/pull/295), [Pertpy](https://github.com/scverse/pertpy/pull/1098), [Graphiti history](https://github.com/getzep/graphiti/pull/1867) and [Graphiti timestamps](https://github.com/getzep/graphiti/pull/1866). Each pull request has its own review status; submission is not acceptance or validation of the wider framework.
 
 </details>
 
-The programme does not yet establish a complete theory of nature or a general predictive advantage across biology. Published results, conditional proofs, passing software checks, failed empirical gates and prospective hypotheses should be read at their own evidence levels. Research records retain their individual sources, versions and reuse terms.
+<details>
+<summary><strong>The earlier six-gate entrance</strong></summary>
 
-Daniel John Murray · [ORCID 0009-0005-1794-5945](https://orcid.org/0009-0005-1794-5945)
+An observer with finite access cannot see everything about the world it measures. What must it remember to predict what happens next? Which actions remain useful before a boundary is reached? The earlier entrance follows those questions through six gates: access, state, action, chart and boundary, geometry, and prediction.
+
+| Start here | What you can inspect |
+|---|---|
+| [Inside experience](https://thantiklermcirony.github.io/bounded-observer/inside.html) | Move, look and zoom in a constructed world; test what a single reading loses, chase a chart horizon and carry a compass around a loop. |
+| [Interactive site](https://thantiklermcirony.github.io/bounded-observer/) | Six gates and twelve demonstrations with their mathematical or empirical status shown. |
+| [Evidence atlas](https://thantiklermcirony.github.io/bounded-observer/evidence.html) | Claim status, scope, sources, limitations and next tests. |
+| [Research library](https://thantiklermcirony.github.io/bounded-observer/library.html) | The earlier 41-record manuscript inventory and prediction ledger, with dated source receipts. |
+| [Laboratories](https://thantiklermcirony.github.io/bounded-observer/labs.html) | Earlier experiments, negative results, instruments and the next tests they require. |
+| [Frozen capstone v2.1](https://github.com/thantiklermcirony/bounded-observer/tree/main/papers/capstone) | *Bounded Composition and Its Horizons*, with figures and the assumptions behind the result. |
+| [Code and checks](https://github.com/thantiklermcirony/bounded-observer/tree/main/toolkit) | Reproducible implementations and tests of the stated mathematics. |
+
+The central composition result is conditional: continuous, associative, strictly monotone composition with a neutral state admits an additive coordinate with a bound at an unreachable horizon. Boundedness by itself does **not** establish that law for every system, a particular geometry, or a general biological prediction.
+
+</details>
+
+---
+
+The programme does not yet establish a complete theory of nature or a general predictive advantage across biology. Published results, conditional proofs, passing software checks, failed empirical gates and prospective hypotheses should be read at their own evidence levels. Research records retain their individual sources, versions and reuse terms.

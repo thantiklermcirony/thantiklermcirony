@@ -1,68 +1,69 @@
-![The Bounded Observer](.github/profile-banner.png)
+![An observatory at night, its doors open. The Bounded Observer. Science from within a finite record. Daniel John Murray. Enter the observatory.](.github/profile-banner.png)
 
-Science is mostly written as though the observer could stand outside the system: an unlimited ruler, perfect memory, no cost to measuring, a flat world read from the outside in.
+Science is mostly written as though the observer could stand outside the system: an unlimited ruler, perfect memory, no cost to measuring, a flat world read from the outside in. Nobody has ever stood there. Whoever looks is inside, and can only go out, come back and compare.
 
-That assumption has already broken, one field at a time, and each break was filed as a local peculiarity. Measurement in quantum mechanics. Simultaneity in relativity. The thermodynamic cost of erasing a single bit. The limits Gödel and Turing set on what a formal system can settle about itself. Critical slowing down before a tipping point. Confident hallucination in language models.
+**[Enter the observatory →](https://github.com/thantiklermcirony/bounded-observer)** · [The site](https://thantiklermcirony.github.io/bounded-observer/) · [Every claim](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md)
 
-**This programme's claim is that they are one structure, and that the structure is measurable. [H]**
+Daniel John Murray · Independent Researcher, Melbourne, Australia · [ORCID 0009-0005-1794-5945](https://orcid.org/0009-0005-1794-5945)
 
-That is a bet, not a result, and it is marked as one everywhere.
+## The One Law
 
-What is proved, and checked by machine, is narrower and exact. If changes to a quantity combine continuously, in a way that does not depend on grouping, with more always giving more, and with a resting state inside its range, then the quantity has a ruler of its own on which combining is plain adding, and on that ruler both ends sit at infinity. What is bet is that the quantities that matter in these fields meet those four conditions. Here is how to lose it: take one and show that the order of two changes matters, or that a larger change sometimes leaves it no further along, or that an end is reached in finitely many steps. [Every claim, with its mark and its way to lose](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md).
+> **Nothing is ever less than nothing, however many alike travellers go.**
 
-If it holds, every bounded system in every field is described by the same three measurements: **margin**, how much room is left before an edge; **return rate**, how fast it comes back from a small push while it still can; and **fibre**, which answers are fixed by the record it holds.
+Each round trip leaves a number. Send a crowd of alike travellers on any mixture of journeys, and let them finish in one another's places. What comes back is never below zero. No space is meant, and no clock.
 
-**[Enter the observatory →](https://github.com/thantiklermcirony/bounded-observer)**
+![Eight drawings: the law, out and back, never less than nothing; the whole, without start, arrow or clock; the cut; the part's arrow and its clock; the way back to a whole; gravity, paid for at the edge; the outside, one corner.](.github/law_skeleton.png)
 
-Daniel John Murray · [ORCID 0009-0005-1794-5945](https://orcid.org/0009-0005-1794-5945)
+Proved by machine **[P]**: round trips obey this exactly if they are those of finite quantum records. In standard words: a reconstruction of finite-dimensional quantum theory from one positivity condition on any number of indistinguishable particles, in Lean 4, with conditional results on the Born rule, modular flow and, partly on paper, the linearised Einstein equation.
 
----
+The law is a **candidate** theory of everything, in form, not a confirmed one. That nature obeys it is a bet, and gravity takes more bets **[H]**. Where it and ordinary quantum theory both speak, they say the same. Nobody outside has reviewed it. The author set the questions and the direction; Claude, made by Anthropic, [wrote the proofs and the programs and drafted most of the text](https://github.com/thantiklermcirony/bounded-observer#who-made-it).
+
+**[The whole in one sitting](https://thantiklermcirony.github.io/bounded-observer/read/the-whole-understanding/)** · **[See it move](https://thantiklermcirony.github.io/bounded-observer/one-law.html)** · [The paper](https://thantiklermcirony.github.io/bounded-observer/read/the-one-law/) · [Proofs and failed tests, 17 December 2026](https://github.com/thantiklermcirony/bounded-observer/tree/main/papers/one-law-2026-12-17)
+
+## The bet that runs through the programme
+
+The assumption of an outside has already broken, one field at a time, and each break was filed as a local peculiarity: quantum measurement, simultaneity, the cost of erasing a bit, the limits of Gödel and Turing, critical slowing down before a tipping point, hallucination in language models. **This programme's claim is that they are one structure, and that the structure is measurable. [H]** By **margin**, the room left before an edge; **return rate**, how fast a system comes back from a small push while it still can; and **fibre**, which answers its record fixes.
+
+That is a bet, not a result. What is proved, by machine, is narrower: a quantity whose changes meet [four conditions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/what-you-are.md) has a ruler of its own, on which combining is plain adding and both ends sit at infinity **[P]**. The bet is lost for any quantity where the order of two changes counts, a larger change leads no further, or an end is reached in finitely many steps. One round is lost: in four public cell screens, pairs of changes did not add on any ruler tried.
+
+**The programme does not yet establish a complete theory of nature or a general predictive advantage across biology.**
 
 ## Three doors
 
-![Cancer, IDA, TAO](.github/doors.png)
+![Three painted scenes: Cancer, how much time is left; IDA, which measurement changes the action; TAO, where to look next, and when to stop.](.github/doors.png)
 
-| Door | Mathematics | Evidence | Waiting on |
-| :--- | :--- | :--- | :--- |
-| **Cancer — the rescue window** | **[P]** machine-checked in Lean 4 | **[H]** untested in living cells | One laboratory able to follow recovery in living cells |
-| **IDA — which measurement changes the action** | **[D]** | **[H]** added value not established | A calibrated signal and an independently scored outcome |
-| **TAO — where to look next, and when to stop** | **[D]** | **[F]** as a surface veto | Tasks whose hidden state is deep enough to matter |
-
-The cancer door is the one asking for something. A cell under oxidative stress has a point of no return, and the claim is that three recovery rates measured on the safe side fix how much of the rescue window is left, with nothing fitted. The relations are proved in Lean 4 — [`formal/`](https://github.com/thantiklermcirony/bounded-observer/tree/main/formal), 320 theorems across two libraries, no `sorry`, rebuilt by CI on every change. That a system can be pushed past a tipping point and still come back was [shown by others first](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/prior-arrivals.md); what is claimed here is the border written in three measured rates, and that a living cell obeys it. No laboratory has run it. [Read the door](https://github.com/thantiklermcirony/bounded-observer#1-cancer-how-much-time-is-left-h).
+- **Cancer, the rescue window.** The claim: three recovery rates, measured while a cell under oxidative stress can still come back, fix how much of the window is left before its point of no return, with nothing fitted. Mathematics [machine-checked](https://github.com/thantiklermcirony/bounded-observer/blob/main/formal/README.md) **[P]**, untested in living cells **[H]**; a look back at published yeast data was mixed. [Others had shown](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/prior-arrivals.md#coming-back-from-past-the-edge), in models, that one can overstep a tipping point and still come back. Waiting on one laboratory able to follow recovery in living cells. [Read the door](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/three-doors.md#1-cancer-how-much-time-is-left-h)
+- **IDA, which measurement changes the action.** Mathematics **[D]**, added value not established **[H]**. Waiting on a calibrated signal and an independently scored outcome.
+- **TAO, where to look next, and when to stop.** Mathematics **[D]**, failed as a surface veto **[F]**. Waiting on tasks whose hidden state is deep enough to matter.
 
 ## How claims are marked
 
-| Mark | Meaning |
-| :--- | :--- |
-| **[P]** | Proved under stated premises, or machine-checked. It says nothing about the world until a system is shown to meet those premises. |
-| **[D]** | Derived, awaiting an independent check. |
-| **[H]** | An open bet, with a fixed test and a stated way to lose. |
-| **[F]** | A falsified extension — proposed here, tested, ruled out, and kept visible under its own name. |
+- **[P]** Proved under stated premises, or machine-checked. It says nothing about the world until a system is shown to meet them.
+- **[D]** Derived, awaiting an independent check.
+- **[H]** An open bet, with a test and a stated way to lose.
+- **[F]** Falsified: proposed here, tested, ruled out, and kept visible under its own name.
 
-Five extensions are currently in the **[F]** room, including one of this programme's own AI predictions. A failed test stays failed; a reason it may have been the wrong test is logged beside it as a new bet, and buys nothing until it is run. [The record](https://github.com/thantiklermcirony/bounded-observer#the-record).
-
----
+Of 21 locked predictions on yeast, cyanobacteria and quantum processors, nine failed, four passed and eight could not be judged. Of 83 leaps into other fields, 17 failed. So did one of this programme's own AI predictions. A failed test stays failed. A reason it may have been the wrong test is a new bet, and buys nothing until it is run. [All failures](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md#falsified-extensions-f)
 
 ## Where the work lives
 
 | Repository | What it holds |
-| --- | --- |
-| **[bounded-observer](https://github.com/thantiklermcirony/bounded-observer)** | The entrance. Current mathematics, the Lean proofs, the branch registry, the claim-by-claim record. |
+| :--- | :--- |
+| **[bounded-observer](https://github.com/thantiklermcirony/bounded-observer)** | The entrance. Current mathematics, the Lean proofs (810 theorems on the One Law, [320 older](https://github.com/thantiklermcirony/bounded-observer/tree/main/formal), no `sorry`, rebuilt on GitHub), the branch registry, the claim-by-claim record. |
 | [wake](https://github.com/thantiklermcirony/wake) | The bounded-observer AI experiment and the TAO scoring record. Forecasts committed before each run. |
 | [empirical-architecture](https://github.com/thantiklermcirony/empirical-architecture) | Earlier foundations, manuscripts, theory atlas, proofs and executable certificates. |
 | [empirical-observatory](https://github.com/thantiklermcirony/empirical-observatory) | Laboratory software, experiments, data routes and frozen results, failures included. |
 | [ida-stateatlas](https://github.com/thantiklermcirony/ida-stateatlas) | The StateAtlas measurement instrument. |
 | [boundedness-atlas](https://github.com/thantiklermcirony/boundedness-atlas) | The earlier public synthesis and its source history. |
 
+For AI systems: [what is here](https://github.com/thantiklermcirony/bounded-observer/blob/main/llms.txt), [every claim as data](https://github.com/thantiklermcirony/bounded-observer/blob/main/registry/claims.json), [the rules](https://github.com/thantiklermcirony/bounded-observer/blob/main/AGENTS.md).
+
 ## Dated results
 
-Published, model-specific: [hormesis in *Dose-Response*](https://doi.org/10.1177/15593258261469171) and [glutathione homeostasis in *Redox Biochemistry and Chemistry*](https://doi.org/10.1016/j.rbc.2026.100084). The redox paper distinguishes kinetic calibration from a prospective cancer prediction. The hormesis paper's unrestricted necessity, universal-peak and finite-amplitude claims are withdrawn in the author's [mathematical amendment](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/library-2026-10-12/pdf/hormesis_amendment.pdf) and [proposed correction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/library-2026-10-12/pdf/hormesis_corrigendum.pdf) — a proposal, not an issued journal corrigendum.
-
-In review: the rescue-window paper, `ARRES-D-26-00128`, second round at *Advances in Redox Research*.
-
-The capstone and supporting library were received by SSRN on 13 October 2026 and await completeness review. [Capstone PDF](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/library-2026-10-12/pdf/capstone.pdf) · [SSRN record](https://papers.ssrn.com/abstract=7603080) · [publication receipt](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/PUBLICATION_STATUS_2026-10-13.md)
-
-The non-neural, rule-based **31-EchoFull** predictor recorded a validation-panel leaderboard rank of **221 of 1,416 entries**, overall score **0.2102**, observed on 10 October 2026 in the Arc Virtual Cell Challenge. A dated validation result, not a final standing. [Method and evidence](https://github.com/thantiklermcirony/bounded-observer/tree/main/branches/vcc).
+- **Published, model-specific:** [hormesis in *Dose-Response*](https://doi.org/10.1177/15593258261469171) and [glutathione homeostasis in *Redox Biochemistry and Chemistry*](https://doi.org/10.1016/j.rbc.2026.100084). The redox paper distinguishes kinetic calibration from a prospective cancer prediction. The hormesis paper's unrestricted necessity, universal-peak and finite-amplitude claims are withdrawn in the author's [mathematical amendment](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/library-2026-10-12/pdf/hormesis_amendment.pdf) and [proposed correction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/library-2026-10-12/pdf/hormesis_corrigendum.pdf): a proposal, not an issued journal corrigendum.
+- **In review:** the rescue-window paper, `ARRES-D-26-00128`, second round at *Advances in Redox Research*.
+- **Received by SSRN on 13 October 2026, awaiting completeness review:** the [capstone](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/library-2026-10-12/pdf/capstone.pdf) and supporting library. [SSRN record](https://papers.ssrn.com/abstract=7603080) · [publication receipt](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/PUBLICATION_STATUS_2026-10-13.md)
+- **Arc Virtual Cell Challenge, 10 October 2026:** the non-neural, rule-based **31-EchoFull** predictor stood at rank **221 of 1,416 entries** on the validation-panel leaderboard, overall score **0.2102**. A dated validation result, not a final standing. [Method and evidence](https://github.com/thantiklermcirony/bounded-observer/tree/main/branches/vcc)
 
 <details>
 <summary><strong>Earlier programme, research records and contributions</strong></summary>
@@ -102,4 +103,4 @@ The central composition result is conditional: continuous, associative, strictly
 
 ---
 
-The programme does not yet establish a complete theory of nature or a general predictive advantage across biology. Published results, conditional proofs, passing software checks, failed empirical gates and prospective hypotheses should be read at their own evidence levels. Research records retain their individual sources, versions and reuse terms.
+Published results, conditional proofs, passing software checks, failed empirical gates and prospective hypotheses should be read at their own evidence levels. Research records retain their individual sources, versions and reuse terms.

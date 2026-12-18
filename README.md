@@ -9,6 +9,10 @@
   <a href="https://thantiklermcirony.github.io/bounded-observer/llms.txt"><strong>For AI</strong></a>
 </p>
 
+**[IDA · I Develop Awareness](https://thantiklermcirony.github.io/bounded-observer/ida.html)**　 When should a device leave you alone?
+
+[Try the virtual headband](https://thantiklermcirony.github.io/bounded-observer/ida.html#try)　·　[What lasts without it?](https://thantiklermcirony.github.io/bounded-observer/ida.html#transfer)　·　[Clinical research](https://thantiklermcirony.github.io/bounded-observer/ida.html#clinical)　·　[Open questions](https://github.com/thantiklermcirony/bounded-observer/blob/main/branches/ida/replicate.md)
+
 ## What can you know from inside?
 
 Two listening posts hear exactly the same echoes. One neighbourhood has six ways out. The other has four. **What could you do at either post to tell them apart?**
@@ -19,7 +23,7 @@ Two listening posts hear exactly the same echoes. One neighbourhood has six ways
 | :--- | :--- |
 | **Your perspective** | [Six steps from memory to prediction](https://thantiklermcirony.github.io/bounded-observer/perspective.html) · [Inside the valley](https://thantiklermcirony.github.io/bounded-observer/inside.html) · [Six essays](https://thantiklermcirony.github.io/bounded-observer/philosophy/book.html) |
 | **The mathematics** | [The idea](https://thantiklermcirony.github.io/bounded-observer/project.html) · [From inside](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/from-inside-2026-12-17/THE_FOREST.md) · [The One Law](https://thantiklermcirony.github.io/bounded-observer/read/the-one-law/) · [Assumptions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) |
-| **Experiments** | [All eight extensions](https://thantiklermcirony.github.io/bounded-observer/labs.html#extensions) · [Tools and tests](https://thantiklermcirony.github.io/bounded-observer/labs.html#tools) · [Radiation](https://thantiklermcirony.github.io/bounded-observer/radiation.html) · [IDA Live](https://thantiklermcirony.github.io/bounded-observer/ida.html) |
+| **Experiments** | [All eight extensions](https://thantiklermcirony.github.io/bounded-observer/labs.html#extensions) · [Tools and tests](https://thantiklermcirony.github.io/bounded-observer/labs.html#tools) · [Radiation](https://thantiklermcirony.github.io/bounded-observer/radiation.html) · [IDA · I Develop Awareness](https://thantiklermcirony.github.io/bounded-observer/ida.html) |
 | **Check a result** | [Echo proofs](https://thantiklermcirony.github.io/bounded-observer/proofs.html?q=LinkEcho) · [Lean source directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [Failed tests](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=F) · [Open questions](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/from-inside-2026-12-17/WHAT_IS_LEFT.md) |
 | **Read and review** | [Moving pictures](https://thantiklermcirony.github.io/bounded-observer/pictures/) · [Guide for reviewers](https://thantiklermcirony.github.io/bounded-observer/read/guide-for-reviewers/) · [Corrections](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/from-inside-2026-12-17/CORRECTIONS.md) · [How to cite](https://github.com/thantiklermcirony/bounded-observer/blob/main/CITATION.cff) |
 

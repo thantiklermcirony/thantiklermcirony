@@ -1,5 +1,33 @@
 [![Daniel John Murray · The Bounded Observer. Go out. Come back. Compare. Open the research website.](.github/entrance.png)](https://thantiklermcirony.github.io/bounded-observer/)
 
+# The Bounded Observer
+
+**Daniel John Murray · Mathematical physics and the limits of observation · Ongoing research**
+
+Before drawing a map of the universe, put the mapmaker inside it. What can you send, receive, remember and compare? **How much of physics follows from what those actions allow?**
+
+[**Try it yourself**](https://thantiklermcirony.github.io/bounded-observer/observer.html) · [Read the discoveries in order](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/reading-order.md) · [Open the research repository](https://github.com/thantiklermcirony/bounded-observer)
+
+## A finite matrix size comes out of the proof
+
+Start with trips you can join and reverse, an identity trip and complex weights for returns. Require one positivity condition for every finite mixture of journeys, allowing identical travellers to exchange endpoints.
+
+**That condition holds if and only if finite complex matrices reproduce all the returns as traces.** Joining trips becomes matrix multiplication. Reversal becomes the adjoint. The weight of staying put gives the matrix size. The theorem needs no prior choice of spatial dimension, coordinates or distances.
+
+[**The exact law**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L107) → [The size](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L215) → [The equivalence in Lean](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L257) · [Related work](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/REVIEWER_GUIDE.md)
+
+## Where that starting point takes us
+
+| Question | What the work shows |
+| --- | --- |
+| **What can even a perfect AI miss?** | Two posts hear identical echoes forever. Six links leave one neighbourhood and four leave the other. A new measurement distinguishes them. [Try the experiment](https://thantiklermcirony.github.io/bounded-observer/echo.html) · [Why guessing fails](https://thantiklermcirony.github.io/bounded-observer/observer.html#ai) |
+| **When should you question your own map?** | In one twenty-step problem, take five readings, then check the instrument. More answers now depend on the same possible mistake. [Change the odds](https://thantiklermcirony.github.io/bounded-observer/observer.html) · [Check the algebra](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/SelfMap.lean) |
+| **What about quantum mechanics?** | Additional conditions on preparation and consistency fix a probability rule for yes-or-no measurements. [Theorem](https://thantiklermcirony.github.io/bounded-observer/proofs.html?q=only_one_chance_rule) · [What is assumed](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) |
+| **How does one observer reach another?** | A quantum model puts the writer, clocks and distant readers in one device. The time of a reading can reverse the signal in a small simulation. [Illustrated paper](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/When-the-Clocks-Cross.pdf) · [Calculation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/FiniteClock.txt) |
+| **Where does gravity enter?** | Boundary information alone leaves the physical response of geometry open. [Conditional result](https://thantiklermcirony.github.io/bounded-observer/project.html#gravity) · [Correction to the area rule](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/inside-2026-12-20/CORRECTION.md) |
+
+**Could learning to check our own shared assumptions mark a turning point for humanity?** [A human singularity?](https://thantiklermcirony.github.io/bounded-observer/observer.html#singularity) sets out that idea and a first experiment. The interpretation is open. The mathematical results stand on their stated premises.
+
 <p align="center">
   <a href="https://thantiklermcirony.github.io/bounded-observer/#quick-links"><strong>Quick links</strong></a>　·　
   <a href="https://thantiklermcirony.github.io/bounded-observer/labs.html"><strong>Observatory</strong></a>　·　
@@ -9,29 +37,17 @@
   <a href="https://thantiklermcirony.github.io/bounded-observer/llms.txt"><strong>For AI</strong></a>
 </p>
 
+### What the evidence means
+
+The [proof directory](https://thantiklermcirony.github.io/bounded-observer/proofs.html) lists formal declarations. The [evidence register](https://thantiklermcirony.github.io/bounded-observer/claims.html) distinguishes paper proofs, computer-checked steps, hypotheses and failed extensions. Independent review is open.
+
+[**P** · Proved under stated assumptions](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=P)　·　[**D** · Derivation awaiting review](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=D)　·　[**H** · Hypothesis](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=H)　·　[**F** · Failed extension](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=F)
+
+## Applications
+
 **[IDA · I Develop Awareness](https://thantiklermcirony.github.io/bounded-observer/ida.html)**　 When should a device leave you alone?
 
 [Try the virtual headband](https://thantiklermcirony.github.io/bounded-observer/ida.html#try)　·　[What lasts without it?](https://thantiklermcirony.github.io/bounded-observer/ida.html#transfer)　·　[Clinical research](https://thantiklermcirony.github.io/bounded-observer/ida.html#clinical)　·　[Open questions](https://github.com/thantiklermcirony/bounded-observer/blob/main/branches/ida/replicate.md)
-
-## What can you know from inside?
-
-Two listening posts hear exactly the same echoes. One neighbourhood has six ways out. The other has four. **What could you do at either post to tell them apart?**
-
-[**Try the two observers →**](https://thantiklermcirony.github.io/bounded-observer/echo.html)　·　[Read the three-page introduction (PDF)](https://thantiklermcirony.github.io/bounded-observer/intro.pdf)　·　[Open the project on GitHub](https://github.com/thantiklermcirony/bounded-observer)
-
-| Explore | Where to begin |
-| :--- | :--- |
-| **Your perspective** | [Six steps from memory to prediction](https://thantiklermcirony.github.io/bounded-observer/perspective.html) · [Inside the valley](https://thantiklermcirony.github.io/bounded-observer/inside.html) · [Six essays](https://thantiklermcirony.github.io/bounded-observer/philosophy/book.html) |
-| **The mathematics** | [The idea](https://thantiklermcirony.github.io/bounded-observer/project.html) · [From inside](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/from-inside-2026-12-17/THE_FOREST.md) · [The One Law](https://thantiklermcirony.github.io/bounded-observer/read/the-one-law/) · [Assumptions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) |
-| **Experiments** | [All eight extensions](https://thantiklermcirony.github.io/bounded-observer/labs.html#extensions) · [Tools and tests](https://thantiklermcirony.github.io/bounded-observer/labs.html#tools) · [Radiation](https://thantiklermcirony.github.io/bounded-observer/radiation.html) · [IDA · I Develop Awareness](https://thantiklermcirony.github.io/bounded-observer/ida.html) |
-| **Check a result** | [Echo proofs](https://thantiklermcirony.github.io/bounded-observer/proofs.html?q=LinkEcho) · [Lean source directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [Failed tests](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=F) · [Open questions](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/from-inside-2026-12-17/WHAT_IS_LEFT.md) |
-| **Read and review** | [Moving pictures](https://thantiklermcirony.github.io/bounded-observer/pictures/) · [Guide for reviewers](https://thantiklermcirony.github.io/bounded-observer/read/guide-for-reviewers/) · [Corrections](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/from-inside-2026-12-17/CORRECTIONS.md) · [How to cite](https://github.com/thantiklermcirony/bounded-observer/blob/main/CITATION.cff) |
-
-### What the evidence means
-
-The two listening posts sit on a single mathematical network. An extra measurement, coordinated across that network, lets each observer identify which neighbourhood they occupy. Whether a physical system allows that measurement is a separate question. The proposed link between motion and gravity remains open to testing.
-
-[**P** · Proved under stated assumptions](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=P)　·　[**D** · Derivation awaiting review](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=D)　·　[**H** · Hypothesis](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=H)　·　[**F** · Failed extension](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=F)
 
 <details>
 <summary><strong>Observatory · Find an extension or its source code</strong></summary>

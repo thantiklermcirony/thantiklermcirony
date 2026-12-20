@@ -7,7 +7,7 @@ Mathematical physics · Quantum information · Cosmology · Memory and human dec
 
 Before drawing a map of the universe, put the mapmaker inside it. What can you send, receive, remember and compare? **How much of physics follows from what those actions allow?**
 
-[**Try the experiment**](https://thantiklermcirony.github.io/bounded-observer/echo.html) · [Read the discoveries in order](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/reading-order.md) · [Open the research repository](https://github.com/thantiklermcirony/bounded-observer)
+[**Who checks the observer?**](https://thantiklermcirony.github.io/bounded-observer/observer.html) · [Try the experiment](https://thantiklermcirony.github.io/bounded-observer/echo.html) · [Read the discoveries in order](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/reading-order.md) · [Open the research repository](https://github.com/thantiklermcirony/bounded-observer)
 
 **Ongoing research · 21 December 2026**　[376 claims and their evidence](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md)　·　[2,981 public Lean declarations](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md)　·　[39 numbered studies and follow-up work](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/reading-order.md)
 
@@ -19,6 +19,32 @@ Start with trips you can join and reverse, an identity trip and complex weights 
 
 [**The exact law**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L107) → [The size](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L215) → [The equivalence in Lean](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L257) · [Related work](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/REVIEWER_GUIDE.md)
 
+## What a better measurement can do
+
+You are at one of two equally likely stations. Ordinary echoes are identical at every tick. **No predictor, human or AI, can beat 50% from this record alone.** Give the observer a coordinated measurement across the network and the answer changes.
+
+| Access in this mathematical model | Best average identification rate |
+| --- | ---: |
+| Ordinary echoes, any duration | 50% |
+| One read with the best setting in the specified probe family | 53.7037% |
+| 100 independent reads at that same setting | 78.8496% |
+| 424 independent reads at that same setting | **95.0072%** |
+
+These are exact-model calculations rounded for display. They assume a fixed hidden station, all links active, fresh registers, ideal controls and no outside clues. The extra measurement has a physical cost. A classical procedure can reproduce its statistics.
+
+<details>
+<summary><strong>Check the 50% limit and the 424-trial threshold</strong></summary>
+
+With identical inputs, the probability of guessing B is the same at A and B. Call it q. The average success rate is ((1 − q) + q) / 2 = 1/2.
+
+For the [specified probe](https://github.com/thantiklermcirony/bounded-observer/blob/main/observatory/echo/README.md#exchange-many-records-and-read-one-control), the two probabilities of a plus reading are (1 + x⁶)/2 and (1 + x⁴)/2 with 0 ≤ x ≤ 1. Guess B on plus. The advantage above 1/2 is x⁴(1 − x²)/4. Set y = x². The identity 4 − 27y²(1 − y) = (1 + 3y)(2 − 3y)² gives a maximum advantage of 1/27 at y = 2/3.
+
+At this fixed setting, the plus probabilities are 35/54 and 39/54. With 424 trials, guess B on **291 or more** plus readings. Summing the larger likelihood at each possible count gives 94.9886% at 423 trials and 95.0072% at 424. An optimal reader can always ignore an extra reading, so 424 is the first crossing at this setting. Other measurements and adaptive designs are a separate question.
+
+[Three Lean statements for one read](https://github.com/thantiklermcirony/thantiklermcirony/blob/main/example/EchoDecision.lean) · [Integer calculation for repeated reads](https://github.com/thantiklermcirony/thantiklermcirony/blob/main/example/count.py) · [Original network and checks](https://github.com/thantiklermcirony/bounded-observer/tree/main/observatory/echo)
+
+</details>
+
 ## From a quantum record to a human decision
 
 The same test runs through these studies. Find two possible worlds that leave the observer exactly the same record. Where the answers differ, identify the missing measurement. The studies include theorems, model calculations and analyses of existing data.
@@ -26,7 +52,7 @@ The same test runs through these studies. Find two possible worlds that leave th
 | Question | What the work shows |
 | --- | --- |
 | **What can even a perfect AI miss?** | Two posts hear identical echoes forever. Six links leave one neighbourhood and four leave the other. A new measurement distinguishes them. [Try the experiment](https://thantiklermcirony.github.io/bounded-observer/echo.html) · [Check the calculation](https://github.com/thantiklermcirony/bounded-observer/blob/main/observatory/echo/README.md) |
-| **When should you question your own map?** | In one twenty-step problem, take five readings, then check the instrument. More answers now depend on the same possible mistake. [Decision problem](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/SelfMap.md) · [Check the algebra](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/SelfMap.lean) |
+| **When should you question your own map?** | In one twenty-step problem, take five readings, then check the instrument. More answers now depend on the same possible mistake. [Change the odds](https://thantiklermcirony.github.io/bounded-observer/observer.html#mapmaker) · [Decision problem](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/SelfMap.md) · [Check the algebra](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/SelfMap.lean) |
 | **What about quantum mechanics?** | Additional conditions on preparation and consistency fix a probability rule for yes-or-no measurements. [Theorem](https://thantiklermcirony.github.io/bounded-observer/proofs.html?q=only_one_chance_rule) · [What is assumed](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) |
 | **How does one observer reach another?** | A quantum model puts the writer, clocks and distant readers in one device. The time of a reading can reverse the signal in a small simulation. [Illustrated paper](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/When-the-Clocks-Cross.pdf) · [Calculation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/FiniteClock.txt) |
 | **Where does gravity enter?** | Boundary information alone leaves the physical response of geometry open. [Conditional result](https://thantiklermcirony.github.io/bounded-observer/project.html#gravity) · [Correction to the area rule](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/inside-2026-12-20/CORRECTION.md) |
@@ -49,9 +75,11 @@ The same test runs through these studies. Find two possible worlds that leave th
 
 ### What the evidence means
 
-The [proof directory](https://thantiklermcirony.github.io/bounded-observer/proofs.html) lists formal declarations. The [evidence register](https://thantiklermcirony.github.io/bounded-observer/claims.html) distinguishes paper proofs, computer-checked steps, hypotheses and failed extensions. Independent review is open.
+The [proof directory](https://thantiklermcirony.github.io/bounded-observer/proofs.html) lists formal declarations. The [evidence register](https://thantiklermcirony.github.io/bounded-observer/claims.html) distinguishes paper proofs, computer-checked steps, hypotheses and failed extensions. Independent review is open. The profile example has its own three Lean statements outside the main index.
 
 [**P** · Proved under stated assumptions](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=P)　·　[**D** · Derivation awaiting review](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=D)　·　[**H** · Hypothesis](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=H)　·　[**F** · Failed extension](https://thantiklermcirony.github.io/bounded-observer/claims.html?kind=F)
+
+[AI and the missing measurement](https://thantiklermcirony.github.io/bounded-observer/observer.html#ai) · [A human singularity? An interpretation to test](https://thantiklermcirony.github.io/bounded-observer/observer.html#singularity)
 
 ## Applications
 

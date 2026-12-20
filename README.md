@@ -2,13 +2,16 @@
 
 # The Bounded Observer
 
-**Daniel John Murray · Mathematical physics and the limits of observation · Ongoing research**
+**Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
+Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
 Before drawing a map of the universe, put the mapmaker inside it. What can you send, receive, remember and compare? **How much of physics follows from what those actions allow?**
 
-[**Try it yourself**](https://thantiklermcirony.github.io/bounded-observer/observer.html) · [Read the discoveries in order](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/reading-order.md) · [Open the research repository](https://github.com/thantiklermcirony/bounded-observer)
+[**Try the experiment**](https://thantiklermcirony.github.io/bounded-observer/echo.html) · [Read the discoveries in order](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/reading-order.md) · [Open the research repository](https://github.com/thantiklermcirony/bounded-observer)
 
-## A finite matrix size comes out of the proof
+**Ongoing research · 21 December 2026**　[376 claims and their evidence](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md)　·　[2,981 public Lean declarations](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md)　·　[39 numbered studies and follow-up work](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/reading-order.md)
+
+## The first theorem derives the size of the record
 
 Start with trips you can join and reverse, an identity trip and complex weights for returns. Require one positivity condition for every finite mixture of journeys, allowing identical travellers to exchange endpoints.
 
@@ -16,17 +19,24 @@ Start with trips you can join and reverse, an identity trip and complex weights 
 
 [**The exact law**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L107) → [The size](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L215) → [The equivalence in Lean](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L257) · [Related work](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/REVIEWER_GUIDE.md)
 
-## Where that starting point takes us
+## From a quantum record to a human decision
+
+The same test runs through these studies. Find two possible worlds that leave the observer exactly the same record. Where the answers differ, identify the missing measurement. The studies include theorems, model calculations and analyses of existing data.
 
 | Question | What the work shows |
 | --- | --- |
-| **What can even a perfect AI miss?** | Two posts hear identical echoes forever. Six links leave one neighbourhood and four leave the other. A new measurement distinguishes them. [Try the experiment](https://thantiklermcirony.github.io/bounded-observer/echo.html) · [Why guessing fails](https://thantiklermcirony.github.io/bounded-observer/observer.html#ai) |
-| **When should you question your own map?** | In one twenty-step problem, take five readings, then check the instrument. More answers now depend on the same possible mistake. [Change the odds](https://thantiklermcirony.github.io/bounded-observer/observer.html) · [Check the algebra](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/SelfMap.lean) |
+| **What can even a perfect AI miss?** | Two posts hear identical echoes forever. Six links leave one neighbourhood and four leave the other. A new measurement distinguishes them. [Try the experiment](https://thantiklermcirony.github.io/bounded-observer/echo.html) · [Check the calculation](https://github.com/thantiklermcirony/bounded-observer/blob/main/observatory/echo/README.md) |
+| **When should you question your own map?** | In one twenty-step problem, take five readings, then check the instrument. More answers now depend on the same possible mistake. [Decision problem](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/SelfMap.md) · [Check the algebra](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/SelfMap.lean) |
 | **What about quantum mechanics?** | Additional conditions on preparation and consistency fix a probability rule for yes-or-no measurements. [Theorem](https://thantiklermcirony.github.io/bounded-observer/proofs.html?q=only_one_chance_rule) · [What is assumed](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) |
 | **How does one observer reach another?** | A quantum model puts the writer, clocks and distant readers in one device. The time of a reading can reverse the signal in a small simulation. [Illustrated paper](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/When-the-Clocks-Cross.pdf) · [Calculation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/FiniteClock.txt) |
 | **Where does gravity enter?** | Boundary information alone leaves the physical response of geometry open. [Conditional result](https://thantiklermcirony.github.io/bounded-observer/project.html#gravity) · [Correction to the area rule](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/inside-2026-12-20/CORRECTION.md) |
+| **How do motion and fields connect?** | The coupled Einstein and Maxwell equations follow under additional local response and measurement assumptions. [Derivation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/JointLaw.md) · [What the assumptions cost](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/What-Pays-for-the-Field.pdf) |
+| **Can the sky select a law of gravity?** | Several laws can fit the same expansion history. A pause in curvature distinguishes them in a specific model. [The proof](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/SkyPause.md) · [Six DESI measurements](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/SixRates.md) · [A neutron-star merger](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/clock-control-2026-12-20/SirenData.md) |
+| **When does memory become necessary?** | In driven systems, erasing a trace and restoring it can reveal whether activity depends on it. [When matter must remember](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/inside-2026-12-20/04-matter/When-Matter-Must-Remember.pdf) · [The first reader](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/inside-2026-12-20/05-reader/The-First-Reader.pdf) |
+| **How does an imagined future affect a present experience?** | With the same zero payoff, 31 of 40 eligible participants rated escaping a loss higher on average than missing a gain. [Archive analysis and limits](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/inside-2026-12-20/02-emotion/The-Future-We-Imagined.pdf) |
+| **Does keeping less help a quantum controller?** | In archived readings, two inputs slightly improved a forecast. Compressing them to the chosen bit lost the advantage. [Read the test](https://github.com/thantiklermcirony/bounded-observer/blob/main/experiments/2026-12-19-measurements/reset/README.md) |
 
-**Could learning to check our own shared assumptions mark a turning point for humanity?** [A human singularity?](https://thantiklermcirony.github.io/bounded-observer/observer.html#singularity) sets out that idea and a first experiment. The interpretation is open. The mathematical results stand on their stated premises.
+**The research aim** is to recover established physics from fewer independent premises. The trace theorem settles a mathematical question. The choice of physical interactions, the origin of a self-maintaining observer and the explanation of subjective experience remain open.
 
 <p align="center">
   <a href="https://thantiklermcirony.github.io/bounded-observer/#quick-links"><strong>Quick links</strong></a>　·　

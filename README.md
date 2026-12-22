@@ -11,7 +11,15 @@ Imagine trying to reconstruct the universe while living inside it. Every clock, 
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
-## Three machines copy a bit perfectly. Can you tell them apart?
+## The one-third test
+
+Three machines can write the same record. Can an observer identify the interaction that wrote it? Change the preparation, wait **one third of a tick** and look for three minus signs. In the model, one writer gives **18.75%**. Any fixed sum of one- and two-qubit interactions within the same energy range gives **at most 6.25%**. Giving the competing machine a wider energy range can erase the difference.
+
+[**Move the clock and change the energy limit**](https://thantiklermcirony.github.io/bounded-observer/records/Window/index.html) · [Nine-page paper](https://thantiklermcirony.github.io/bounded-observer/records/Window/Which-law.pdf) · [72 locally checked Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/window-2026-12-22/Checks.md) · [Proposed experiment](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/window-2026-12-22/Trial.md)
+
+**Where inference stops.** The same study constructs two different Hamiltonians that agree on every accessible local history and can both protect a three-bit memory against one error. The results are mathematical. The physical test is open.
+
+## The original copy test
 
 **Stop halfway through a tick.** Give each machine a 1 and a 0 in separate trials. Count how often the source still holds its input and both the clock and the receiver read 1.
 
@@ -34,7 +42,7 @@ The first and last devices agree on the signal. The control input tells them apa
 - [Particle charges](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Matter/README.md), [the assumptions behind gravity](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Common-Cone/README.md) and [what an observer can recover from the sky](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Forest/README.md).
 - [Order and prediction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Locality/README.md), [learning from error](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Learning/README.md) and [how a human checks a model of the world](https://thantiklermcirony.github.io/bounded-observer/observer.html).
 
-[**383 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [5,583 public theorem and lemma entries](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean source files in the new collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [How to reproduce the results](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
+[**389 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [5,655 public theorem and lemma entries](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean source files in the new collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [How to reproduce the results](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
 The proof directory includes helper lemmas. Reused prerequisites are indexed once and the latest studies have separate local checks.
 

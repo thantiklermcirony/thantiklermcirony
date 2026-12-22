@@ -11,6 +11,22 @@ Imagine trying to reconstruct the universe while living inside it. Every clock, 
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
+## Which clock wins?
+
+**Change only the reader and the answer changes twice.** Guess how far one clock is ahead of another. Use two fresh pairs with the same hidden offset. Leave the clocks ready for the next observer. In this finite quantum model, the two designs trade places as the reader gains or loses access to a prepared bit.
+
+| Reader | A · 7, 6, 4 | B · 9, 6, 4 |
+|---|---:|---:|
+| One known answer slot | 71/128 | **73/128** |
+| Two equally likely slots | **93/256** | 92/256 |
+| Two slots and a returned bit at odds 2 to 1 | 54/128 | **55/128** |
+
+The bit comes back independent of the clocks. It can still be correlated with the answer. Require complete independence before readout and the advantage disappears. These are exact model probabilities under specified energy-conserving controls. A hardware test remains open.
+
+[**Try all three readers**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-Meter/index.html) · [Read the paper](https://thantiklermcirony.github.io/bounded-observer/records/Inside-Meter/Inside-meter.pdf) · [14 studies in order](https://thantiklermcirony.github.io/bounded-observer/records.html#renewal) · [Proof scope](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/renewal-2026-12-23/Inside-Meter/Checks.md)
+
+[Download the 14 studies](https://github.com/thantiklermcirony/bounded-observer/raw/refs/heads/main/papers/Bounded-Observer-R23-R36.zip) · [From the first law to a working clock](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/renewal-2026-12-23/README.md) · [562 new Lean entries](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/renewal.md) · [What is still assumed](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md)
+
 ## The bit that never flipped
 
 **A clock can make an untouched bit look as if it changed.** Read the clock and the bit once on each of many copies. The chance of reading 1 can be 10% at the entrance and 90% at the exit. Both positions occur equally often. They select different mixtures of the original copies.
@@ -68,7 +84,7 @@ The first and last devices agree on the signal. The control input tells them apa
 - [Particle charges](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Matter/README.md), [the assumptions behind gravity](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Common-Cone/README.md) and [what an observer can recover from the sky](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Forest/README.md).
 - [Order and prediction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Locality/README.md), [learning from error](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Learning/README.md) and [how a human checks a model of the world](https://thantiklermcirony.github.io/bounded-observer/observer.html).
 
-[**394 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [5,839 public theorem and lemma entries](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
+[**398 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [6,401 public theorem and lemma entries](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
 The proof directory includes helper lemmas. Reused prerequisites are indexed once and the latest studies have separate local checks.
 

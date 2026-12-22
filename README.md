@@ -5,11 +5,38 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-Before drawing a map of the universe, put the mapmaker inside it. What can you send, receive, remember and compare? **How much of physics follows from what those actions allow?**
+**Ongoing research · 22 December 2026**
 
-[**Who checks the observer?**](https://thantiklermcirony.github.io/bounded-observer/observer.html) · [Try the experiment](https://thantiklermcirony.github.io/bounded-observer/echo.html) · [Read the discoveries in order](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/reading-order.md) · [Open the research repository](https://github.com/thantiklermcirony/bounded-observer)
+Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
-**Ongoing research · 21 December 2026**　[376 claims and their evidence](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md)　·　[2,981 public Lean declarations](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md)　·　[39 numbered studies and follow-up work](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/reading-order.md)
+[**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
+
+## Three machines copy a bit perfectly. Can you tell them apart?
+
+**Stop halfway through a tick.** Give each machine a 1 and a 0 in separate trials. Count how often the source still holds its input and both the clock and the receiver read 1.
+
+| In the finite quantum model | Input 1 | Input 0 | Difference |
+|---|---:|---:|---:|
+| Minimum preparation cost | 50% | 0% | **50 points** |
+| Pairwise design A | 25% | 0% | **25 points** |
+| Pairwise design B | 50% | 25% | **25 points** |
+
+The first and last devices agree on the signal. The control input tells them apart. The result assumes a fixed apparatus and perfect scheduled readings. The pair designs return exactly at their minimum required energy range. These numbers are mathematical predictions awaiting physical testing.
+
+[**Try the comparison**](https://thantiklermcirony.github.io/bounded-observer/records/00-RELAY.html) · [Paper](https://thantiklermcirony.github.io/bounded-observer/records/Inside-Relay/Clock-writes.pdf) · [Combined Lean theorem](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/collection/Inside-Relay/RelayLaw.lean#L100) · [Counterexamples](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Inside-Relay/Tests.md)
+
+## Follow the connections
+
+- [From one exchange law to finite quantum records](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/One-Proof/README.md) and [the limits of reconstruction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/One-Proof/Counterexample.md).
+- [How long a clock can remember](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Inside-Odds/README.md), [which interactions leave records](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Inside-Relay/README.md) and [when influence must be possible in reverse](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Inside-Atlas/README.md).
+- [Particle charges](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Matter/README.md), [the assumptions behind gravity](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Common-Cone/README.md) and [what an observer can recover from the sky](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Forest/README.md).
+- [Order and prediction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Locality/README.md), [learning from error](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Learning/README.md) and [how a human checks a model of the world](https://thantiklermcirony.github.io/bounded-observer/observer.html).
+
+[**383 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [5,551 public theorem and lemma entries](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean source files in the new collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [How to reproduce the results](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
+
+The proof directory includes helper lemmas. Reused prerequisites are indexed once and the latest studies have separate local checks.
+
+The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 
 ## The first theorem derives the size of the record
 

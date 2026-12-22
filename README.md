@@ -5,11 +5,19 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research · 22 December 2026**
+**Ongoing research · 23 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
+
+## What did the memory cost?
+
+A change costs one unit of energy. The memory bit pays that unit as it flips, so a first reading gives **zero**. Reverse the bit and the reading gives **two**. Average them and the original **one** reappears.
+
+In this finite quantum model, a stable memory can serve as the unit for comparing energy gaps across a system. That lets us test whether the gaps follow from independently supplied probabilities, without a time stamp on each trial. The test needs detectable transfers and matched measurements. Change the coupling during reversal and the answer can be wrong. These are calculated results awaiting physical tests.
+
+[**Reverse the bit**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-Store/index.html) · [R16–R18 in order](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Nine-page clock paper](https://thantiklermcirony.github.io/bounded-observer/records/Inside-Pace/Invisible-swap.pdf) · [Detector derivation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/Inside-Store/README.md) · [Lean proofs](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/Inside-Store/Checks.md) · [Failure cases](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/Inside-Store/Apparatus.md)
 
 ## The one-third test
 
@@ -37,12 +45,14 @@ The first and last devices agree on the signal. The control input tells them apa
 
 ## Follow the connections
 
+- [How long a laboratory can predict its own experiments](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/Inside-Protocol/README.md), [what ties probabilities to a clock](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/Inside-Pace/README.md) and [what a memory can measure](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/Inside-Store/README.md).
+
 - [From one exchange law to finite quantum records](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/One-Proof/README.md) and [the limits of reconstruction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/One-Proof/Counterexample.md).
 - [How long a clock can remember](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Inside-Odds/README.md), [which interactions leave records](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Inside-Relay/README.md) and [when influence must be possible in reverse](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Inside-Atlas/README.md).
 - [Particle charges](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Matter/README.md), [the assumptions behind gravity](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Common-Cone/README.md) and [what an observer can recover from the sky](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Forest/README.md).
 - [Order and prediction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Locality/README.md), [learning from error](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Learning/README.md) and [how a human checks a model of the world](https://thantiklermcirony.github.io/bounded-observer/observer.html).
 
-[**389 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [5,655 public theorem and lemma entries](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean source files in the new collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [How to reproduce the results](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
+[**394 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [5,730 public theorem and lemma entries](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R18](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
 The proof directory includes helper lemmas. Reused prerequisites are indexed once and the latest studies have separate local checks.
 

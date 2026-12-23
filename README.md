@@ -5,11 +5,44 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research · 23 December 2026**
+**Ongoing research · 24 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
+
+## What disappears when you count only the successes?
+
+**R77 · A clock with a probe.** A clock makes a step. Look more closely and that step contains three moves. If you attach the probe to every move, will it tell you the same thing? In the model, the answer depends on which records you keep.
+
+| How the probe interacts | Flips among clocks that finish | Clocks that finish among all launches |
+|---|---:|---:|
+| One direct transition | 20.00% | 97.76% |
+| Three smaller transitions | 20.00% | 67.04% |
+
+The designs agree on the unprobed transition at zero energy. They differ in where the probe acts. The [calculation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R77/Refinement/results.txt) rules out a tempting shortcut. We cannot simply apply the same feedback rule to every smaller move and expect the original prediction to survive. These percentages are **model predictions** at a fixed read time.
+
+**Which observation would settle the difference?** In a separate [six-state model](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R77/Port/README.md), a weaker probe can imitate a stronger one throughout a scan. Move the two levels together instead of in opposite directions and the reading separates to **10.00% versus 26.47%**. The next physical test needs independent calibration and a prediction withheld from the fit.
+
+[**Try the two controls**](https://thantiklermcirony.github.io/bounded-observer/records/R77/Demo/index.html) · [Read R77](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R77/README.md) · [Check the failed rule](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R77/Refinement/README.md) · [How many frequencies suffice?](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R77/Inverse/README.md)
+
+## From a single exchange rule to a working instrument
+
+| Question | Where to start |
+|---|---|
+| Why do finite matrices appear? | [The exchange rule and its converse in Lean](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L257) |
+| Can every fresh trial miss a memory? | [R42 · Change the experiment midway](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R42/README.md) |
+| What can a clock reveal about an expanding world? | [R47 · A record of expansion](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R47/README.md) |
+| Does curvature belong to the world or the reader? | [R56 · Three readings](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R56/README.md) and [R63 · The biased receiver](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R63/README.md) |
+| What does one probe predict about two? | [R76 · The original bounded addition law returns](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R76/Bridge/README.md) |
+| How does evidence change a human decision? | [Try the observer exercise](https://thantiklermcirony.github.io/bounded-observer/observer.html) |
+
+[**R41–R77 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/README.md) · [41 interactive pages](https://thantiklermcirony.github.io/bounded-observer/records.html#measure) · [1,947 additional Lean entries](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/measure.md) · [Reproduction and archive](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/CHECKS.md) · [What remains open](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md)
+
+The new work narrows which descriptions fit a record. Quantum evolution and the specified apparatus remain inputs. A universal law of motion, the particle spectrum and a physical account of subjective experience remain open.
+
+<details>
+<summary>Earlier clock, memory and copying studies through R40</summary>
 
 ## Can two local clocks share one law?
 
@@ -88,6 +121,8 @@ The first and last devices agree on the signal. The control input tells them apa
 
 **Can one bit tell two laws apart?** Two rival interactions agree on every smaller group of bits at equilibrium. In a finite model, a controlled preparation makes one bit enough to distinguish them. [Try it](https://thantiklermcirony.github.io/bounded-observer/records.html#witness) · [Read the follow-up](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/witness-2026-12-22/README.md) · [Check the two mathematical tests and error bounds](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/witness-2026-12-22/WitnessLaw.lean#L56)
 
+</details>
+
 ## Follow the connections
 
 - [How long a laboratory can predict its own experiments](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/Inside-Protocol/README.md), [what ties probabilities to a clock](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/Inside-Pace/README.md) and [what a memory can measure](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/Inside-Store/README.md).
@@ -97,7 +132,7 @@ The first and last devices agree on the signal. The control input tells them apa
 - [Particle charges](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Matter/README.md), [the assumptions behind gravity](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Common-Cone/README.md) and [what an observer can recover from the sky](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Forest/README.md).
 - [Order and prediction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Locality/README.md), [learning from error](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Learning/README.md) and [how a human checks a model of the world](https://thantiklermcirony.github.io/bounded-observer/observer.html).
 
-[**402 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [6,490 public theorem and lemma entries](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
+[**406 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [8,437 public theorem and lemma entries](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
 The proof directory includes helper lemmas. Reused prerequisites are indexed once and the latest studies have separate local checks.
 

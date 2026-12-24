@@ -5,14 +5,24 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R115 · 24 December 2026**
+**Ongoing research through R116 · 24 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
 <!-- observation:begin -->
-## Can a different world give the same answers?
+## Do both waves slow down?
+
+**R116** compares two laws that give the same speed for one signal in every direction. Bring in a second signal. In one law the two stay together. In the other the relationship between them can change. A yes-or-no comparison on two copies reveals the difference.
+
+In three spatial dimensions, **six directions suffice** to test whether all the wave modes in the model share a propagation cone at one background. Five can miss a difference. If the test passes across an open range of gradients, a regular first-gradient action for two or more scalar fields is locally determined by its response through order four. The argument allows a nonlinear law in which the signals slow together.
+
+Lean checks the central fifth-order calculation. The full classification has a written proof. The need for this particular record to survive perfectly remains an assumption.
+
+[**Try R116**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R116/index.html) · [Guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/R116.md) · [Six directions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R116/Six/README.md) · [Classification](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R116/Material/README.md) · [What Lean checked](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R116/Material/Kernel.md) · [Replay](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/observation-2026-12-24/Inside-R116/Checks.md)
+
+### Can a different world give the same answers?
 
 **R115** asks whether a perfect record of expansion could identify the force behind a wave. In the model an elastic material can change its response so that all three dimensions of the room stretch in exactly the same way under two different interactions.
 
@@ -36,7 +46,7 @@ The detector uses these conservative bounds over proper times 0.555 to 0.565 in 
 
 [**Try R112**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R112/index.html) · [Two ruler readings](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R112/Meter/index.html) · [Inverse proof](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R112/Meter/README.md) · [Short guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/R112.md) · [Full study](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R112/README.md) · [Receiver](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R112/Receiver/README.md) · [R112 source](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/observation-2026-12-24/Inside-R112/README.md) · [R111 blind spot](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R111/README.md) · [Directional test](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R111/index.html)
 
-[**R102–R115 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/README.md) · [All demonstrations](https://thantiklermcirony.github.io/bounded-observer/records.html#observation) · [256 Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/observation.md) · [Reproduce the checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/observation-2026-12-24/CHECKS.md) · [Download the collection](https://github.com/thantiklermcirony/bounded-observer/raw/refs/heads/main/papers/Bounded-Observer-R102-R115.zip)
+[**R102–R116 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/README.md) · [All demonstrations](https://thantiklermcirony.github.io/bounded-observer/records.html#observation) · [278 Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/observation.md) · [Reproduce the checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/observation-2026-12-24/CHECKS.md) · [Download the collection](https://github.com/thantiklermcirony/bounded-observer/raw/refs/heads/main/papers/Bounded-Observer-R102-R116.zip)
 <!-- observation:end -->
 
 ## How much of a world can you reconstruct from inside it?

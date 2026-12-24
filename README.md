@@ -5,11 +5,43 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research · 24 December 2026**
+**Ongoing research through R101 · 24 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
+
+## How much of a world can you reconstruct from inside it?
+
+**R101 · Recovering a quantum circuit from shuffled measurements**
+
+Take 421 columns of readings from a quantum processor. Remove the labels. Mix the final readings in with the earlier ones. Could you tell which bits were neighbours and which interaction came first?
+
+I tested that question using **2.6 million archived shots across 13 layouts** from [Google Quantum AI](https://zenodo.org/records/11403595). The reader knew the experiment repeatedly checked pairs along a chain. It received no coordinates or gate lists. The published circuits supplied the answer key.
+
+| What the reader tried | What happened |
+|---|---:|
+| Recover contacts using pairs, given the terminal fields | 507 of 520 |
+| Recover contacts using triples | **520 of 520** |
+| Order readings on the last six layouts with the first correction | 4 timing errors |
+| Repeat with the revised comparison | **0 timing errors** |
+
+**Every field found its place in all 13 layouts.** A separate check also found a flaw in the explanation. The proposed noise model predicted a correlation would vanish. It was positive in all 13 layouts. This is a retrospective test on one device. It recovers an intended circuit within a known design family. A test on new measurements is open.
+
+[**Pick a shuffled reading**](https://thantiklermcirony.github.io/bounded-observer/records/R101/Explore/index.html) · [See the reconstruction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/return-2026-12-24/R101/Map/README.md) · [Inspect the scores](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/return-2026-12-24/R101/Map/results.txt) · [Rerun the checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/return-2026-12-24/CHECKS.md)
+
+## Now run the question the other way
+
+Suppose you start from a proposed law of motion. Can the same law describe the instrument you use to test it?
+
+- **A clock in an expanding world.** In [three mathematical models](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/return-2026-12-24/R101/Engine/README.md) the reader wins 71.36% of completed trials. At the same density its chance of finishing ranges from 0.21% to 100%. The decision to count only completed runs hides nearly the entire difference.
+- **A signal that keeps one bit.** A [conditional derivation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/return-2026-12-24/R101/Cone/README.md) finds a Dirac form of propagation when a specific distinction survives interference after every permitted journey. The argument needs continuous unitary motion, spatial symmetry, strict finite speed, at least two active directions and irreducible internal dynamics. The mass scale stays free.
+- **A moving clock.** [Two clocks can agree at rest](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/return-2026-12-24/R101/Link/README.md) and disagree after an exit port is recorded. In the example the best chance of reading a phase sign drops from 100% to 69.74% for one of them.
+
+[**R78–R101 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/return-2026-12-24/README.md) · [29 interactive pages](https://thantiklermcirony.github.io/bounded-observer/records.html#return) · [1,131 additional Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/return.md) · [What remains open](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md)
+
+<details>
+<summary>R41–R77 · Earlier clocks, measurements and the limits of a single probe</summary>
 
 ## What disappears when you count only the successes?
 
@@ -25,6 +57,8 @@ The designs agree on the unprobed transition at zero energy. They differ in wher
 **Which observation would settle the difference?** In a separate [six-state model](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R77/Port/README.md), a weaker probe can imitate a stronger one throughout a scan. Move the two levels together instead of in opposite directions and the reading separates to **10.00% versus 26.47%**. The next physical test needs independent calibration and a prediction withheld from the fit.
 
 [**Try the two controls**](https://thantiklermcirony.github.io/bounded-observer/records/R77/Demo/index.html) · [Read R77](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R77/README.md) · [Check the failed rule](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R77/Refinement/README.md) · [How many frequencies suffice?](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R77/Inverse/README.md)
+
+</details>
 
 ## From a single exchange rule to a working instrument
 
@@ -77,7 +111,7 @@ The bit comes back independent of the clocks. It can still be correlated with th
 
 **A clock can make an untouched bit look as if it changed.** Read the clock and the bit once on each of many copies. The chance of reading 1 can be 10% at the entrance and 90% at the exit. Both positions occur equally often. They select different mixtures of the original copies.
 
-The latest paper shows how to catch that mistake and how a working memory can keep a result. In one design, a register with room for about **2,955 bits** needs just **one blank bit**. The other cells can start completely random. These are predictions of a finite quantum model. Hardware tests and independent review remain open.
+This study shows how to catch that mistake and how a working memory can keep a result. In one design, a register with room for about **2,955 bits** needs just **one blank bit**. The other cells can start completely random. These are predictions of a finite quantum model. Hardware tests and independent review remain open.
 
 [**Test the clock**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-Absorption/index.html) · [12-page paper](https://thantiklermcirony.github.io/bounded-observer/records/Inside-Absorption/Internal-record.pdf) · [R21 phase comparison](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/Inside-Phase/README.md) · [R22 overview](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/Inside-Absorption/README.md) · [Proofs and checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/Inside-Absorption/Checks.md) · [Download R22](https://github.com/thantiklermcirony/bounded-observer/raw/refs/heads/main/papers/memory-2026-12-23/downloads/Bounded-Observer-Inside-Absorption.zip)
 
@@ -132,7 +166,7 @@ The first and last devices agree on the signal. The control input tells them apa
 - [Particle charges](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Matter/README.md), [the assumptions behind gravity](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Common-Cone/README.md) and [what an observer can recover from the sky](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Forest/README.md).
 - [Order and prediction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Locality/README.md), [learning from error](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/read/Learning/README.md) and [how a human checks a model of the world](https://thantiklermcirony.github.io/bounded-observer/observer.html).
 
-[**406 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [8,437 public theorem and lemma entries](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
+[**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [9,568 public theorem and lemma entries](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
 The proof directory includes helper lemmas. Reused prerequisites are indexed once and the latest studies have separate local checks.
 

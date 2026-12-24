@@ -5,48 +5,39 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R116 · 24 December 2026**
+**Ongoing research through R127 · 25 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
 <!-- observation:begin -->
-## Do both waves slow down?
+## Can a detector tell you what happened first?
 
-**R116** compares two laws that give the same speed for one signal in every direction. Bring in a second signal. In one law the two stay together. In the other the relationship between them can change. A yes-or-no comparison on two copies reveals the difference.
+A click looks like a simple fact. But a signal can come back, hit the detector a second time and undo the first mark. **R127** separates two questions that a successful first reading leaves open.
 
-In three spatial dimensions, **six directions suffice** to test whether all the wave modes in the model share a propagation cone at one background. Five can miss a difference. If the test passes across an open range of gradients, a regular first-gradient action for two or more scalar fields is locally determined by its response through order four. The argument allows a nonlinear law in which the signals slow together.
+| Question | What the mathematics establishes |
+|---|---|
+| **What will I see if I look at an unknown time?** | In one stationary model, a controlled register reports the correct count on more than 99.99% of inspections. The example needs at least 10,485 distinct occupied energies. [Clock and controls](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/holding/Inside-R127/Plateau/README.md) · [Energy cost](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/holding/Inside-R127/Plateau/Cost.md) |
+| **Can I still recover the first answer on visit 10,000?** | With 17 possible answers, an initially blank pure state and fixed reversible updates, **170,001 levels** are necessary and sufficient for perfect retention through 10,000 visits. [Lower bound and construction](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/holding/Inside-R127/Visits/README.md) · [Detector model](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/holding/Inside-R127/Return/README.md) |
 
-Lean checks the central fifth-order calculation. The full classification has a written proof. The need for this particular record to survive perfectly remains an assumption.
+The two results use different devices. Both assume quantum dynamics. A [separate lattice test](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/holding/Inside-R127/Bench/README.md) shows why a short test can mislead. Both first-click probabilities exceed 99.97%. In the largest box their long-time means are 50% and 88.25%.
 
-[**Try R116**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R116/index.html) · [Guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/R116.md) · [Six directions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R116/Six/README.md) · [Classification](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R116/Material/README.md) · [What Lean checked](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R116/Material/Kernel.md) · [Replay](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/observation-2026-12-24/Inside-R116/Checks.md)
+[![R127 simulation. In a box of length 512 both averages start near 77%. After 100,000 round trips one is at 50.00% and the other at 76.52%.](https://raw.githubusercontent.com/thantiklermcirony/bounded-observer/main/site/media/r127-time.svg)](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/holding/Inside-R127/Bench/README.md)
 
-### Can a different world give the same answers?
+For a box of length 512, each point averages from launch to the labelled time. [Read the six comparisons](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-25/Inside-R127/Bench/chain.txt).
 
-**R115** asks whether a perfect record of expansion could identify the force behind a wave. In the model an elastic material can change its response so that all three dimensions of the room stretch in exactly the same way under two different interactions.
+[**Try R127**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R127/index.html) · [Plain-language guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/holding/R127.md) · [R117–R127 in order](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/holding/README.md) · [945 Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) · [Check the files](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-25/CHECKS.md) · [Collection ZIP](https://github.com/thantiklermcirony/bounded-observer/raw/refs/heads/main/papers/Bounded-Observer-R117-R127.zip)
 
-Repeat the experiment with the **same material and energy** but different wavelengths. The difference between the two histories reveals the interaction under the specified launch conditions. A second test uses the wave equation directly. In the simulation, leaving a mass term out gives a strength of 3.31563. Including it recovers 6 and predicts a measurement reserved for checking the answer.
+### Three steps along the way
 
-[**Try R115**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R115/index.html) · [Plain-language guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/R115.md) · [One history](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R115/Elastic/README.md) · [Two launches](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R115/Twins/README.md) · [Local test](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R115/Weak/README.md) · [Verification](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/observation-2026-12-24/Inside-R115/Checks.md)
+* **[R122 · Will the reply arrive?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R122/index.html)** A signal can reach its destination after the chance of an answer has passed. [Compare the assumed expansion histories](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/holding/Inside-R122/Sky/README.md).
+* **[R125 · Why ask a fifth reader?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R125/index.html)** With sixteen readers each 75% accurate, every group of four can look independent while a majority is always right. Testing groups of five forces a chance of a tie or loss. [Check the probabilities](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/holding/Inside-R125/Copies/README.md).
+* **[R126 · What did the clock count?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R126/index.html)** Two clocks agree on a specified net crossing. A late record alone can miss the first crossing. [Inspect rival explanations](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/holding/Inside-R126/Rivals.md).
 
-### What changed from the earlier model?
+**[IDA · Recoverability Lab](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html)** explores a related question with simulated examples. Can signal history predict performance on an independent visual task? [Read the workflow](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/README.md) and the [decision theorem](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/idalab.md). In a separate [check on archived EEG](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/BASELINE.md), 107 of 109 participants showed higher posterior alpha power with eyes closed. This known contrast checks the calculation. The candidate missed [all three synthetic prediction tests](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/demo.txt). Whether [a prompt helps a person](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/CENTRE.md) remains open.
 
-[**R114**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R114/index.html) counted the early readings needed to distinguish competing wave spectra with a calibrated family of materials. [**R113**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R113/index.html) showed how splitting a clock can reveal its own influence while preserving mean stress. R115 allows the pressure law itself to be unknown. In that wider family, any fixed finite set of the direct volume and stretch readings can have an exact rival.
-
-**R111** studies two laws of matter. When fields vary only in time and along one spatial axis, the extra interaction drops out of the equations. Repeat any of those experiments with a better clock and the laws still agree. [Send a wave across that axis](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R111/Across/README.md) and the predicted speeds separate.
-
-**R112** shows how even a perfect measurement can give the right number for the wrong reason. Two different laws give exactly the same final separation of two marks if we change how fast the expansion started. [Measure the same marks once earlier](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R112/Meter/index.html) and the two measurements together identify both unknowns throughout the specified model family.
-
-A separate calculation includes a gravitating receiver that reads the wave itself. During the chosen interval, even a measurement offset of ±0.0004 leaves one reading above 0.0103 and the other below.
-
-[![R112 · Model field with offset. At coupling 12 the range is 0.0076 to 0.0098. At coupling zero the range is 0.0108 to 0.0130.](https://raw.githubusercontent.com/thantiklermcirony/bounded-observer/main/site/media/r112-ranges.svg)](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R112/index.html)
-
-The detector uses these conservative bounds over proper times 0.555 to 0.565 in model units. The interactive plot uses tighter bounds. They assume a prescribed wave train, classical gravity and an ideal receiver whose mean energy enters the equations. Choosing between the laws in nature still requires an experiment.
-
-[**Try R112**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R112/index.html) · [Two ruler readings](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R112/Meter/index.html) · [Inverse proof](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R112/Meter/README.md) · [Short guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/R112.md) · [Full study](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R112/README.md) · [Receiver](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R112/Receiver/README.md) · [R112 source](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/observation-2026-12-24/Inside-R112/README.md) · [R111 blind spot](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R111/README.md) · [Directional test](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R111/index.html)
-
-[**R102–R116 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/README.md) · [All demonstrations](https://thantiklermcirony.github.io/bounded-observer/records.html#observation) · [278 Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/observation.md) · [Reproduce the checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/observation-2026-12-24/CHECKS.md) · [Download the collection](https://github.com/thantiklermcirony/bounded-observer/raw/refs/heads/main/papers/Bounded-Observer-R102-R116.zip)
+[R102–R116 · Earlier clock studies](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/README.md) · [Research catalogue](https://thantiklermcirony.github.io/bounded-observer/records.html#holding)
 <!-- observation:end -->
 
 ## How much of a world can you reconstruct from inside it?
@@ -206,7 +197,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The proof directory includes helper lemmas. Reused prerequisites are indexed once and the latest studies have separate local checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **10,814 public theorems and lemmas in 1,027 Lean files**, including supporting steps. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 
@@ -281,6 +272,8 @@ The [proof directory](https://thantiklermcirony.github.io/bounded-observer/proof
 [AI and the missing measurement](https://thantiklermcirony.github.io/bounded-observer/observer.html#ai) · [A human singularity? An interpretation to test](https://thantiklermcirony.github.io/bounded-observer/observer.html#singularity)
 
 ## Applications
+
+**[IDA · Recoverability Lab](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html)** · [Protocol and software](https://github.com/thantiklermcirony/bounded-observer/tree/main/apps/ida-lab). Compare private signals against independent performance in a static task. Simulations alone cannot establish clinical benefit.
 
 **[IDA · I Develop Awareness](https://thantiklermcirony.github.io/bounded-observer/ida.html)**　 When should a device leave you alone?
 

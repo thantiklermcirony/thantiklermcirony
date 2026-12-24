@@ -5,14 +5,22 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R113 · 24 December 2026**
+**Ongoing research through R114 · 24 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
 <!-- observation:begin -->
-## Can a clock hide the law it measures?
+## How many clocks does it take to identify a law?
+
+**R114** lets the waves themselves be unknown. Two expanding worlds with different interaction strengths give exactly the same first four clock durations. The fifth differs by just 6.386 × 10⁻³⁹ cycles. An ideal comparison of two clocks can reveal that difference even when each clock viewed alone looks identical.
+
+For the same seven waves, the exact count rises from ten early readings to seventeen as the list of alternatives grows. The proof specifies the launch conditions, gravity, recording material and allowed wave numbers. The required precision can be extreme.
+
+[**Try R114**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R114/index.html) · [Plain-language guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/R114.md) · [Counting theorem](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R114/Finite/README.md) · [Exact pair](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R114/Alias/README.md) · [Quantum comparison](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R114/Relative/README.md) · [Verification](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/observation-2026-12-24/Inside-R114/Checks.md)
+
+### Can a clock hide the law it measures?
 
 **R113** gives two model worlds with exactly the same final pair of clock states. A matter interaction is present in one and absent in the other. In the first world all the clock material is active. In the second only half is active. The clocks exert pressure, which changes expansion.
 
@@ -34,7 +42,7 @@ The detector uses these conservative bounds over proper times 0.555 to 0.565 in 
 
 [**Try R112**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R112/index.html) · [Two ruler readings](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R112/Meter/index.html) · [Inverse proof](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R112/Meter/README.md) · [Short guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/R112.md) · [Full study](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R112/README.md) · [Receiver](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R112/Receiver/README.md) · [R112 source](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/observation-2026-12-24/Inside-R112/README.md) · [R111 blind spot](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/Inside-R111/README.md) · [Directional test](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R111/index.html)
 
-[**R102–R113 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/README.md) · [All demonstrations](https://thantiklermcirony.github.io/bounded-observer/records.html#observation) · [225 Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/observation.md) · [Reproduce the checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/observation-2026-12-24/CHECKS.md) · [Download the collection](https://github.com/thantiklermcirony/bounded-observer/raw/refs/heads/main/papers/Bounded-Observer-R102-R113.zip)
+[**R102–R114 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/README.md) · [All demonstrations](https://thantiklermcirony.github.io/bounded-observer/records.html#observation) · [242 Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/observation.md) · [Reproduce the checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/observation-2026-12-24/CHECKS.md) · [Download the collection](https://github.com/thantiklermcirony/bounded-observer/raw/refs/heads/main/papers/Bounded-Observer-R102-R114.zip)
 <!-- observation:end -->
 
 ## How much of a world can you reconstruct from inside it?

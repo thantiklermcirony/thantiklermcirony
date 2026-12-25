@@ -5,13 +5,34 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R181 · 25 December 2026**
+**Ongoing research through R187 · 26 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
 <!-- observation:begin -->
+## Can a clock test the law that makes it tick?
+
+Give an observer three quantum registers in a model of an expanding world. Two act as switches. The third reads how their energies affect its timing. **Two rival laws predict almost the same first reading.** Change the preparation of the reader slightly and the second reading flips sign between the laws.
+
+[**Try the two readings**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R187/index.html) · [How the test works](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R187/Three.md) · [Read R182–R187 in order](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R182-R187.md) · [Reproduce the checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R187/Checks.md)
+
+| Model at nominal calibration | Joint response | Second reading |
+|---|---:|---:|
+| [One rate from the mean energy](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R187/Three.md) | ≈ 2 | −0.99944 |
+| [Square root applied to the energy operator](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R187/Three.md) | ≈ 2 | +0.99946 |
+| [Specified additive linear drives](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R187/Three.md) | ≤ 1 | Depends on visibility |
+
+The scores are **model predictions**. A [propagating wave](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R187/Field.md) can imitate the earlier quadratic signal. Other nonlinear interactions could imitate both readings here. [Timing variations](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R187/Budget.md) can erase the difference. No physical test has been run.
+
+**How we got here.** [R182](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R182/index.html) asks what a wait costs. [R183](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R183/index.html) stores time in the relation between two clocks. [R184](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R184/index.html) gives the device its own controls. [R185](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R185/index.html) compares two clock rules. [R186](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R186/index.html) asks who can see a shared record.
+
+[Assumptions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) · [Lean coverage](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay141.md) · [Six studies with offline experiments](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/Bounded-Observer-R182-R187.zip) · [SHA-256](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/Bounded-Observer-R182-R187.zip.sha256)
+
+<details>
+<summary>R176–R181 · What every pair can miss</summary>
+
 ## Two worlds. Every pair of clocks agrees. What does a third clock see?
 
 Take six coupled oscillators. Put a clock at every site. In two explicit models, **every one-clock and two-clock experiment gives the same answer**, even with perfect timing. Three contacts in a single experiment reveal a sign around a loop that no choice of axes can hide.
@@ -26,7 +47,9 @@ Take six coupled oscillators. Put a clock at every site. In two explicit models,
 | [An interaction invisible to pairs](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R181/Echo.md) | A separate three-clock calculation gives an error below 0.32% under either of two candidate laws after 900 independent trials with ideal controls. This is a prediction awaiting experiment. |
 | [From gravity to the clock itself](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R176/index.html) | R176 tests a gravitational wave prediction. [R177](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R177.md), [R178](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R178.md) and [R179](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R179/index.html) ask what a clock can expose in matter that appears quiet. |
 
-[**Where the assumptions enter**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) · [Lean and written arguments](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay141.md) · [All 41 studies in this collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/README.md)
+[**Where the assumptions enter**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) · [Lean and written arguments](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay141.md) · [All 47 studies in this collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/README.md)
+
+</details>
 
 <details>
 <summary>R165–R175 · The physical record and gravity</summary>
@@ -45,7 +68,7 @@ Take six coupled oscillators. Put a clock at every site. In two explicit models,
 | [R173 · Can a moving rod fool a clock?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R173/index.html) | Two distinct signal comparisons recover a spacetime interval under [explicit hypotheses](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R173/Interval.lean). |
 | [R174 · What counts as balance?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R174/index.html) | Two opposite signals can give a false balance. [Take the box apart and put it back together](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R174/Assembly.md) to test the detector weights. |
 
-[**R165–R175 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R165-R175.md) · [Lean index](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay141.md) · [Replay R175](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R175/Checks.md) · [All 41 studies](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/README.md)
+[**R165–R175 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R165-R175.md) · [Lean index](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay141.md) · [Replay R175](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R175/Checks.md) · [All 47 studies](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/README.md)
 
 </details>
 
@@ -426,7 +449,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **12,360 public theorems and lemmas in 1,188 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **12,457 public theorems and lemmas in 1,194 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

@@ -5,14 +5,28 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R144 · 25 December 2026**
+**Ongoing research through R147 · 25 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
 <!-- observation:begin -->
-## What does a return time measure?
+## What does a successful signal prove?
+
+**[R147 · Try sending a fading wave](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R147/index.html)**. Every fixed wavelength in this model eventually loses the original signal. Yet a message can reach a distant receiver almost perfectly, at twice the speed of the stable waves. How? Retune the packet for each journey and give both ends more space. The [calculation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R147/Aperture.md) gives the cost. For the example coupling, both widths must grow faster than the cube root of the journey time to make the error vanish.
+
+| Study | What it establishes under its assumptions |
+|---|---|
+| [R145 · One clock, two returns](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R145.md) | A single connected quantum model supports two different arrival times. A programmed internal clock can record both. [Try the clock](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R145/index.html) |
+| [R146 · A common signal cone](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R146.md) | If the specified transitions are available but have no strict energy crossings, slopes must agree on a connected directed network with paths both ways. The wave law needs further assumptions. [Try six lines](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R146/index.html) |
+| [R147 · Where the inference fails](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R147.md) | Reliable delivery alone does not forbid such a crossing. A cheaper carrier can travel more slowly. [Which waves must agree?](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R147/Edge.md) |
+
+[Lean statements and reports](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay141.md) · [What remains a written derivation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R147/Checks.md). These are models. A common vacuum speed has yet to be derived from the observer assumptions.
+
+**[IDA · Can knowing the way back change the break?](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/TimingReplay/README.md)** A rehearsal catches a reminder shown too early, even with exactly the same recorded answers. A [second test](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Coordination/README.md) separates what a note stores from the effort of using it. The timing records are synthetic. Whether a person feels freer to pause remains open.
+
+### What does a return time measure?
 
 **[R144 · Try the spin echo](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R144/index.html)**. A switch connects one extra spin at the far end of a chain. The returning pattern reverses sign. With a local preparation on a maximally mixed background under a stated resource limit, the best leading time for a useful answer is d/(2J). The single-carrier model in R143 needs d/J. Here d counts layers and J limits the interaction across each layer, with ℏ = 1. Specifying the allowed physical carriers matters.
 
@@ -265,7 +279,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **11,547 public theorems and lemmas in 1,094 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **11,581 public theorems and lemmas in 1,098 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

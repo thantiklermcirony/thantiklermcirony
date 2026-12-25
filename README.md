@@ -5,14 +5,22 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R143 · 25 December 2026**
+**Ongoing research through R144 · 25 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
 <!-- observation:begin -->
-## How fast can an answer come home?
+## What does a return time measure?
+
+**[R144 · Try the spin echo](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R144/index.html)**. A switch connects one extra spin at the far end of a chain. The returning pattern reverses sign. With a local preparation on a maximally mixed background under a stated resource limit, the best leading time for a useful answer is d/(2J). The single-carrier model in R143 needs d/J. Here d counts layers and J limits the interaction across each layer, with ℏ = 1. Specifying the allowed physical carriers matters.
+
+At 1,024 links the model gives more than 99.74% correct for either setting at the chosen time. A separate example changes how soon evidence appears by moving a signal that was already there. [Derivation and resources](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R144/Echo/README.md) · [Background](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R144/Background/README.md) · [Scope of six Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R144/Checks.md) · [R144 archive](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R144.md)
+
+**[IDA · What can I set down?](https://thantiklermcirony.github.io/bounded-observer/ida-code.html)** Try a separate experiment in finite memory. A card saves two digits. Depending on which ones matter, that leaves 64, eight or one possible answer. Can saving the right information make a pause easier before the card appears? [Counting proof and proposed test](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/ReturnCode/README.md) · [Offline puzzle and code](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/IDA-Return-Code.zip). The human effect remains open.
+
+### How fast can an answer come home?
 
 **[R143 · Try the four-lane receiver](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R143/index.html)**. A single excitation travels out to a distant switch and brings its sign back. In a class of quantum networks with coupling across each layer bounded by J, useful evidence cannot return in a fixed fraction less than d/J for large distance d in hops, with ℏ = 1. A time-independent receiver approaches that limit. It can give a blank. In the calibrated model the wrong output stays dark.
 
@@ -257,7 +265,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **11,538 public theorems and lemmas in 1,092 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **11,547 public theorems and lemmas in 1,094 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

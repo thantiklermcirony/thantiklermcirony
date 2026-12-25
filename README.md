@@ -5,13 +5,49 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R127 · 25 December 2026**
+**Ongoing research through R140 · 25 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
 <!-- observation:begin -->
+## Can the same physics make a signal and keep the answer?
+
+A source has just enough energy to make one pair of waves. Each wave leaves a mark. Give either observer their own mark and they cannot tell which way the source was set. Let them compare and, at one instant, **every run gives the right answer**. A little later, the source can take the energy back and both marks can vanish.
+
+[![One-quantum model. The probability of a readable sign rises to one near time 7.273 and falls to about 58 percent at time 20.](https://raw.githubusercontent.com/thantiklermcirony/bounded-observer/main/site/media/r140-record.svg)](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R140/index.html)
+
+**[Move through time in R140](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R140/index.html)** · [Check the exact crossing](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/signal/Inside-R140/Memory/README.md) · [Read the paper](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/signal/Inside-R140/README.md) · [What the optical data test](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/signal/Inside-R140/Evidence/README.md)
+
+This is a finite quantum model with calibrated paths. Each point assumes no earlier inspection. The [ideal wave calculation](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/signal/Inside-R140/Window/README.md) asks a different question. How much information vanishes if a detector adds two opposite readings before comparing them? We can now calculate that loss. Whether a local observer can keep the answer after the energy returns remains open.
+
+### How the pieces connect
+
+| Question | What the comparison settles |
+|---|---|
+| [Can a meter check its own scale?](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/signal/R129.md) | A single moving energy level identifies a finite chain under specified conditions. [Nine readings](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/signal/R130.md) can also hide an infinite system behind five effective levels. |
+| [What shape does motion have?](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/signal/R135.md) | Three observers can rule out a flat squared-distance map of their relative kinetic costs. This tests motion, leaving spatial curvature open. |
+| [Can reactions select a law of motion?](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/signal/R137.md) | Two reaction patterns survive the stated constraints. The same reaction probabilities can still hide different speeds. |
+| [What does it cost to read a clock?](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/signal/R138.md) | Waves form a moving clock. [A disturbance returns](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/signal/R139.md) after appearing to fade. A separate quantum calculation bounds the cost of amplification. |
+
+[**R128–R140 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/signal/README.md) · [All demonstrations](https://thantiklermcirony.github.io/bounded-observer/records.html#signal) · [655 additional Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) · [Reproduce](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/signal-2026-12-25/CHECKS.md) · [Download the collection](https://github.com/thantiklermcirony/bounded-observer/raw/refs/heads/main/papers/Bounded-Observer-R128-R140.zip)
+
+The checks distinguish proofs under stated assumptions, numerical examples and observations from published experiments. A common microscopic law connecting the models to matter and gravity is still missing.
+
+### How would a person use a record?
+
+**[IDA · Recoverability Lab](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html)** explores a related question with simulated examples. Can signal history predict performance on an independent visual task? [Read the workflow](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/README.md) and the [decision theorem](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/idalab.md). In a separate [check on archived EEG](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/BASELINE.md), 107 of 109 participants showed higher posterior alpha power with eyes closed. Yet [only 11 pairs](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/coverage/Pairs.md) passed the shared posterior reference check. Simple alpha ranked all 11 correctly. [Explore the other 98](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#coverage). The candidate missed [all three synthetic prediction tests](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/demo.txt).
+
+**[Do you already have a way back?](https://thantiklermcirony.github.io/bounded-observer/ida-card.html)** Try a voluntary bookmark or leave a plan alone. [Two studies](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/NextStep/Study/README.md) give reasons to measure effort separately from recall. [Test a prediction about late reminders](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/NextStep/README.md) with invented examples. Human benefit remains untested.
+
+**[Can a sensor choose a better moment?](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#match-test)** A signal can predict every answer and still tell us nothing about when to interrupt. Shuffle the same messages across similar visits and test what timing adds. The [calculator](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Match/README.md) uses invented answers. [Compare two cues](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#two-ways) that help equally when people want a break. Only one also helps when they want to stay. [Five related studies](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Match/Evidence.md) distinguish checking the clock from feeling at ease.
+
+**[Can you put a task down and pick it back up?](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#return-study)** Explore an independent [320-student study](https://doi.org/10.3758/s13423-026-02985-6). Among students shown a reminder, the groups told 50% and 100% both got about 75% of later targets right. They mentioned the task on 29.9% and 15.9% of earlier checks respectively. [Reproduce our exploratory comparison](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Return/README.md). The study did not test IDA. Whether [a prompt helps a person](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/CENTRE.md) remains open. [Try two worlds with identical averages](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#choice-audit) to see [what even a perfect sensor could add](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Choice/Ceiling.md).
+
+<details>
+<summary>R117–R127 · The cost of keeping the first answer</summary>
+
 ## Can a detector tell you what happened first?
 
 A click looks like a simple fact. But a signal can come back, hit the detector a second time and undo the first mark. **R127** separates two questions that a successful first reading leaves open.
@@ -35,13 +71,7 @@ For a box of length 512, each point averages from launch to the labelled time. [
 * **[R125 · Why ask a fifth reader?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R125/index.html)** With sixteen readers each 75% accurate, every group of four can look independent while a majority is always right. Testing groups of five forces a chance of a tie or loss. [Check the probabilities](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/holding/Inside-R125/Copies/README.md).
 * **[R126 · What did the clock count?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R126/index.html)** Two clocks agree on a specified net crossing. A late record alone can miss the first crossing. [Inspect rival explanations](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/holding/Inside-R126/Rivals.md).
 
-**[IDA · Recoverability Lab](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html)** explores a related question with simulated examples. Can signal history predict performance on an independent visual task? [Read the workflow](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/README.md) and the [decision theorem](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/idalab.md). In a separate [check on archived EEG](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/BASELINE.md), 107 of 109 participants showed higher posterior alpha power with eyes closed. Yet [only 11 pairs](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/coverage/Pairs.md) passed the shared posterior reference check. Simple alpha ranked all 11 correctly. [Explore the other 98](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#coverage). The candidate missed [all three synthetic prediction tests](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/demo.txt).
-
-**[Do you already have a way back?](https://thantiklermcirony.github.io/bounded-observer/ida-card.html)** Try a voluntary bookmark or leave a plan alone. [Two studies](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/NextStep/Study/README.md) give reasons to measure effort separately from recall. [Test a prediction about late reminders](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/NextStep/README.md) with invented examples. Human benefit remains untested.
-
-**[Can a sensor choose a better moment?](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#match-test)** A signal can predict every answer and still tell us nothing about when to interrupt. Shuffle the same messages across similar visits and test what timing adds. The [calculator](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Match/README.md) uses invented answers. [Compare two cues](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#two-ways) that help equally when people want a break. Only one also helps when they want to stay. [Five related studies](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Match/Evidence.md) distinguish checking the clock from feeling at ease.
-
-**[Can you put a task down and pick it back up?](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#return-study)** Explore an independent [320-student study](https://doi.org/10.3758/s13423-026-02985-6). Among students shown a reminder, the groups told 50% and 100% both got about 75% of later targets right. They mentioned the task on 29.9% and 15.9% of earlier checks respectively. [Reproduce our exploratory comparison](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Return/README.md). The study did not test IDA. Whether [a prompt helps a person](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/CENTRE.md) remains open. [Try two worlds with identical averages](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#choice-audit) to see [what even a perfect sensor could add](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Choice/Ceiling.md).
+</details>
 
 [R102–R116 · Earlier clock studies](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/observation/README.md) · [Research catalogue](https://thantiklermcirony.github.io/bounded-observer/records.html#holding)
 <!-- observation:end -->
@@ -203,7 +233,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **10,842 public theorems and lemmas in 1,031 Lean files**, including supporting steps. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **11,497 public theorems and lemmas in 1,085 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

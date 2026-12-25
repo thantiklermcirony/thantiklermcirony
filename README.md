@@ -5,13 +5,32 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R164 · 25 December 2026**
+**Ongoing research through R175 · 25 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
 <!-- observation:begin -->
+## What can a clock tell us about gravity?
+
+**Keep the system fixed. Change the clock rule. A current of 0.5 disappears from the balance test.** [Try the two readings](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R175/index.html). Select *Hide current* and then *Unit advance*. The current stays the same. The error goes from zero to −1 in the model’s units. A clock can hide the very effect it was supposed to reveal.
+
+[R175 · One running clock](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R175/One.md) asks how to rule that out. Use one material clock rule across many different preparations. In a smooth canonical model with three spatial dimensions, consistency fixes the shape of the gravitational kinetic term. The [independent mechanical test](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R175/Balance.md) can fix its sign and relative scale under shared calibration. Whether a physical apparatus can meet all these conditions remains open.
+
+| What leads to this question? | What the model gives us |
+|---|---|
+| [R165–R168 · What can a reader learn?](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R165-R175.md) | Changing the measurement can expose an interaction invisible at equilibrium. A signal reaching a wire can still fail to deliver a record. |
+| [R169–R171 · Do carriers share a speed?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R169/index.html) | Almost perfect conversion is possible even at speeds 2 and 6. [Finite exchanges](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R171/README.md) give a stronger test. |
+| [R172 · How quickly can a record appear?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R172/index.html) | At the earliest possible certain finish for six required steps, the chance of finishing by halfway is exactly **1 in 64** in the stated quantum model. |
+| [R173 · Can a moving rod fool a clock?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R173/index.html) | Two distinct signal comparisons recover a spacetime interval under [explicit hypotheses](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R173/Interval.lean). |
+| [R174 · What counts as balance?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R174/index.html) | Two opposite signals can give a false balance. [Take the box apart and put it back together](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R174/Assembly.md) to test the detector weights. |
+
+[**R165–R175 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R165-R175.md) · [Lean index](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay141.md) · [Replay R175](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R175/Checks.md) · [All 35 studies](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/README.md)
+
+<details>
+<summary>R128–R164 · Signals, moving laboratories, quantum controls and hidden interactions</summary>
+
 ## What can a shared measurement miss?
 
 **Two spins can become entangled while an observer comparing only their common motion sees no change.** [R164 · Hidden interactions](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R164/Profiles.md) shows what changes when one field acts more strongly at some sites than others. In a six-spin model, **44 exact probabilities** can reveal which groups evolve independently. Each probability takes repeated trials to estimate. The calculation assumes calibrated controls, independent preparations and two copies.
@@ -181,6 +200,11 @@ This is a finite quantum model with calibrated paths. Each point assumes no earl
 
 The checks distinguish proofs under stated assumptions, numerical examples and observations from published experiments. A common microscopic law connecting the models to matter and gravity is still missing.
 
+</details>
+
+<details>
+<summary>IDA · Human decisions and the recoverability lab</summary>
+
 ### How would a person use a record?
 
 **[IDA · Recoverability Lab](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html)** explores a related question with simulated examples. Can signal history predict performance on an independent visual task? [Read the workflow](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/README.md) and the [decision theorem](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/idalab.md). In a separate [check on archived EEG](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/BASELINE.md), 107 of 109 participants showed higher posterior alpha power with eyes closed. Yet [only 11 pairs](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/coverage/Pairs.md) passed the shared posterior reference check. Simple alpha ranked all 11 correctly. [Explore the other 98](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#coverage). The candidate missed [all three synthetic prediction tests](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/demo.txt).
@@ -190,6 +214,8 @@ The checks distinguish proofs under stated assumptions, numerical examples and o
 **[Can a sensor choose a better moment?](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#match-test)** A signal can predict every answer and still tell us nothing about when to interrupt. Shuffle the same messages across similar visits and test what timing adds. The [calculator](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Match/README.md) uses invented answers. [Compare two cues](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#two-ways) that help equally when people want a break. Only one also helps when they want to stay. [Five related studies](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Match/Evidence.md) distinguish checking the clock from feeling at ease.
 
 **[Can you put a task down and pick it back up?](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#return-study)** Explore an independent [320-student study](https://doi.org/10.3758/s13423-026-02985-6). Among students shown a reminder, the groups told 50% and 100% both got about 75% of later targets right. They mentioned the task on 29.9% and 15.9% of earlier checks respectively. [Reproduce our exploratory comparison](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Return/README.md). The study did not test IDA. Whether [a prompt helps a person](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/CENTRE.md) remains open. [Try two worlds with identical averages](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#choice-audit) to see [what even a perfect sensor could add](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Choice/Ceiling.md).
+
+</details>
 
 <details>
 <summary>R117–R127 · The cost of keeping the first answer</summary>
@@ -379,7 +405,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **11,926 public theorems and lemmas in 1,125 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **12,251 public theorems and lemmas in 1,182 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

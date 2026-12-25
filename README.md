@@ -5,14 +5,33 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R159 · 25 December 2026**
+**Ongoing research through R161 · 25 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
 <!-- observation:begin -->
-## Can two short waves tell us what a whole ring would read?
+## How far can one detector see?
+
+**[R161 · Find the hidden state](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R161/index.html)**. Start from a single state. Prepare the system in three steps. One model has a connection to an extra state. Keep only the leading signal at high momentum and the two models agree. At a chosen finite time, their chances of returning to the prepared state are **100% and about 57%**. [Twenty trials](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R161/Tip.md) can distinguish this particular pair with less than 1.4% error under the stated independence and accuracy assumptions.
+
+What can be tested across a whole family of models? [R160](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R160/index.html) uses a yes-or-no return detector and repeated trials at different delays. It requires a preparation covering every relevant state. [R161](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R161/README.md) gives a test starting from just one state. In a finite quantum model with the specified controls, exact return probabilities can establish a shared quadratic law of motion on every state reachable from that start. In three dimensions, the leading signal can require four preparation steps. [A more demanding reading near zero time](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R161/Short.md) needs only three.
+
+[What two moving copies miss](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R161/Frame.md) · [Test the controls](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R161/Echo.md) · [Scope of the 23 Lean steps](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R161/Checks.md) · [R161 files](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R161.md) · [R160 files](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R160.md)
+
+These are mathematical tests and synthetic examples. Whether a physical system meets their assumptions remains open.
+
+### IDA · Can silence be a message?
+
+**[Try the reminder experiment](https://thantiklermcirony.github.io/bounded-observer/ida-silence.html)**. Imagine an app that offers to show you the next step in a puzzle more often if that step has changed. The deadline passes without an offer. You have learned something about the puzzle. Does that help you let go, or leave you watching the clock?
+
+In [an invented example](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Silence/README.md), a predicted gain of 12 percentage points disappears if responses during silence change. The proposed experiment compares the entire routine with random offers and with a break free of early prompts. A [separate sampling check](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Frozen/README.md) shows why the earlier 2.5-point example would be inconclusive with 100 people per group. No human benefit has been demonstrated.
+
+<details>
+<summary>R158–R159 · Measuring a ring from a small part, plus the IDA invitation study</summary>
+
+### Can two short waves tell us what a whole ring would read?
 
 **[R159 · Try the two waves](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R159/index.html)**. Give the second half of one wave a minus sign. Multiply the first reading by 1.5 and subtract half the second. For measurements whose Fourier range fits one block, the result is exactly the reading of a wave spanning the ring. **The worst-case error doubles.** On two blocks, no unbiased linear combination of these local measurements can do better.
 
@@ -27,6 +46,8 @@ Imagine trying to reconstruct the universe while living inside it. Every clock, 
 ### IDA · Would another reading help someone take a break?
 
 **[Compare quiet with an optional offer](https://thantiklermcirony.github.io/bounded-observer/ida-invitation.html)**. Start with the person's choice. When either option is welcome, could a signal help decide when to offer a reminder? In an invented example the signal is worth ten percentage points if the group effects are known. With some outcomes missing, the best fixed yes-or-no rule can lose five points. A planned chance of offering in the uncertain group guarantees a gain of 2.5 points before the cost of measuring. This calculation gives no evidence of a health benefit. [Proposed experiment](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Invitation/README.md) · [Decision proof](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Invitation/Choice.md) · [Lean and checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Invitation/Checks.md)
+
+</details>
 
 <details>
 <summary>R156–R157 · A moving detector and the IDA pause experiment</summary>
@@ -345,7 +366,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **11,828 public theorems and lemmas in 1,117 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **11,876 public theorems and lemmas in 1,121 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

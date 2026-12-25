@@ -5,14 +5,33 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R147 · 25 December 2026**
+**Ongoing research through R155 · 25 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
 <!-- observation:begin -->
-## What does a successful signal prove?
+## Can a finite set of readings reveal a common geometry?
+
+**[Try the nineteenth reading](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R155/index.html)**. Two theories agree at 18 momentum settings, down to every energy level. Reverse one direction at setting 19. One predicts squared energies 12 and 15. The other predicts 9 and 18. These are constructed examples. Why can any finite check decide a law over infinitely many momenta?
+
+**R155 gives three equivalent tests inside one model.** Start with finite Hermitian matrices that depend linearly on momentum plus a constant, with a fixed division of the bands. In a connected network, the absence of a persistent energy surplus for a specified particle emitting a pair at high momentum forces a common quadratic geometry and relativistic energy laws. In three dimensions, complete signed spectra at 19 settings per system can certify the same result in exact arithmetic. The law does not determine the masses or guarantee access to those bands in nature.
+
+[**Read the proof**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R155/README.md) · [19 settings and error bounds](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R155/Finite.md) · [What Lean checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R155/Checks.md) · [Astronomical constraints](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R155/Sky.md)
+
+| Route to R155 | What the comparison can miss |
+|---|---|
+| [R148–R150 · Moving observers](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R148/index.html) | Agreement on waves can hide a disagreement about how a signal splits. [Recoil](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R149.md) and [a third speed](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R150.md) test that freedom. |
+| [R151 · Four reflections](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R151/index.html) and [R152 · Finite records](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R152.md) | Which information is available to a detector matters. Extra access can defeat a bound based on the final record. |
+| [R153 · Preparing the pulse](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R153.md) and [R154 · Two beams](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R154/index.html) | The energy to create two particles can conceal the individual motion laws. R155 supplies those laws with additional assumptions. |
+
+**[IDA · Can asking change who returns?](https://thantiklermcirony.github.io/bounded-observer/ida-asking.html)** A break can end with the same number returning to a task and different people doing so. Try the [bounds and study replay](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/Asking/README.md), [compare possible pairings](https://thantiklermcirony.github.io/bounded-observer/ida-pairings.html) or [test whether a sensor could help enough](https://thantiklermcirony.github.io/bounded-observer/ida-wear.html). The calculators use invented examples. Whether IDA helps people settle remains open.
+
+<details>
+<summary>R141–R147 · How a signal reaches a clock</summary>
+
+### What does a successful signal prove?
 
 **[R147 · Try sending a fading wave](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R147/index.html)**. Every fixed wavelength in this model eventually loses the original signal. Yet a message can reach a distant receiver almost perfectly, at twice the speed of the stable waves. How? Retune the packet for each journey and give both ends more space. The [calculation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R147/Aperture.md) gives the cost. For the example coupling, both widths must grow faster than the cube root of the journey time to make the error vanish.
 
@@ -57,6 +76,8 @@ At 1,024 links the model gives more than 99.74% correct for either setting at th
 [Why they differ](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R141/Delay/README.md) · [Exact count](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R141/Limits/README.md) · [R141 Lean source](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R141/Delay/RelayGap.lean) · [Laboratory comparison](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R141/Evidence/README.md) · [R141 guide and download](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R141.md)
 
 **[IDA · A separate study of 25 people](https://thantiklermcirony.github.io/bounded-observer/ida-lab.html#next-cue)**. In an interrupted computer task with induced fatigue, 22 rated workload lower with a next-action cue than without one. Six of those 22 also rated their awareness lower. [Reproduce the paired counts](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/ReturnEvidence/README.md) and see how much a sensor could still improve on those scores. The study did not test IDA or relief during a break. [What would count as helping a busy mind?](https://github.com/thantiklermcirony/bounded-observer/blob/main/apps/ida-lab/WhatChanges.md)
+
+</details>
 
 ### Where the physics question began
 
@@ -279,7 +300,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **11,581 public theorems and lemmas in 1,098 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **11,741 public theorems and lemmas in 1,110 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

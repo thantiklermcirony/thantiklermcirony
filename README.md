@@ -5,13 +5,26 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R161 · 25 December 2026**
+**Ongoing research through R164 · 25 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
 <!-- observation:begin -->
+## What can a shared measurement miss?
+
+**Two spins can become entangled while an observer comparing only their common motion sees no change.** [R164 · Hidden interactions](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R164/Profiles.md) shows what changes when one field acts more strongly at some sites than others. In a six-spin model, **44 exact probabilities** can reveal which groups evolve independently. Each probability takes repeated trials to estimate. The calculation assumes calibrated controls, independent preparations and two copies.
+
+| Question | Result and limit |
+|---|---|
+| [How much preparation is enough?](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R162/README.md) | R162 gives a bound even when the number of hidden states is unknown. [R163 sharpens it](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R163/Shorter.md) for a specified way of covering the accessible states. |
+| [Can identical spectra hide different dynamics?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R163/index.html) | **Try four clock ticks.** Two simulated systems agree on the return signal at every fixed setting. Switching the order separates them. [A rule for one fails for two](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R163/README.md). |
+| [What survives composition?](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R163/Plane.md) | A common response geometry survives combining independent systems with matched calibration. It also predicts [a distance between records](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R163/Geometry.md). |
+| [Why reverse three pulses?](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R164/README.md) | Under a rotation symmetry, unequal return probabilities select **three control directions**. Identifying those with physical space is an open step. |
+
+[Recover signed exchange strengths](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R164/Exchange.md) · [See the Lean proof](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R164/Turn.lean) · [What remains conditional](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R164/Checks.md)
+
 ## How far can one detector see?
 
 **[R161 · Find the hidden state](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R161/index.html)**. Start from a single state. Prepare the system in three steps. One model has a connection to an extra state. Keep only the leading signal at high momentum and the two models agree. At a chosen finite time, their chances of returning to the prepared state are **100% and about 57%**. [Twenty trials](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R161/Tip.md) can distinguish this particular pair with less than 1.4% error under the stated independence and accuracy assumptions.
@@ -366,7 +379,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **11,876 public theorems and lemmas in 1,121 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **11,926 public theorems and lemmas in 1,125 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

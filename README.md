@@ -5,13 +5,32 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R191 · 26 December 2026**
+**Ongoing research through R236 · 26 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
 <!-- observation:begin -->
+## What can a detector learn when it also gravitates?
+
+**R236 · Two waves begin with the same energy.** One changes the shape of space. The other travels in a material field. A detector interacts with the material wave. That changes the motion of the wave and the geometry the detector inhabits.
+
+In this reduced quantum model, **the detector can keep a reliable bit while the effect of switching on its sensitivity tends to zero**. The cost grows. With bounded sensitivity to squared material amplitude and a fixed energy density budget, doubling the wave number multiplies the lower bound on reference action by four. A construction reaches the same scaling. It assumes a collective phase reference. Whether one local observer can prepare and read it remains open.
+
+[**Try the detector**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R236/index.html) · [Construction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-26/Inside-R236/Record.md) · [Cost bound](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-26/Inside-R236/Cost.md) · [Normalization correction](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-26/CORRECTIONS.md) · [What Lean checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-26/Inside-R236/Checks.md)
+
+| Three ways to challenge the argument | What the test shows |
+|---|---|
+| [Can every pair agree while an instrument misses information?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R204/index.html) | In [published qubit tables](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-26/Inside-R204/Data.md), removing a setting preserves 48 pair scores. Predicted accuracy for mixtures drops from 66.90% to 51.13%. The mixture trials are calculated. |
+| [Does moving the observer select a geometry?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R223/index.html) | A tetrahedral rival survives some motion comparisons. [R224](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-26/Inside-R224/Matter.md) excludes it under explicit assumptions about collisions and local response. |
+| [Can clocks determine the form of gravity?](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R235/index.html) | [R234](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-26/Inside-R234/Resolution.md) and [R235](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-26/Inside-R235/Clocks.md) recover the Einstein energy expression up to constants under assumptions about geometry, locality and resolution. Rapid waves can evade finite sampling. |
+
+[**R192–R236 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-26/README.md) · [All 44 interactive studies](https://thantiklermcirony.github.io/bounded-observer/records.html#waves) · [Lean coverage](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay192.md) · [Download all 45 studies](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/Bounded-Observer-R192-R236.zip) · [SHA-256](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/Bounded-Observer-R192-R236.zip.sha256)
+
+<details>
+<summary>R188–R191 · When can a clock restart?</summary>
+
 ## What changes when a clock restarts?
 
 **R191 · Can waiting make one part of a record count for more?** The exchange law assigns whole counts. If the clock can start again under the same law, a change in the relative weights must clear a minimum. A continuous clock can take steps smaller than that.
@@ -35,6 +54,8 @@ Take one coherent clock with continuous advances that compose by adding elapsed 
 **What changed in the gravity tests?** A [wave](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/Inside-R188/Carrier.md) reproduces both preferred decisions in R187. [R188](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R188/index.html) tests two fresh probes under isolation assumptions. [R189](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R189/index.html) limits how well a clock can copy the target at a fixed energy allowance. [R190 corrects the interpretation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R190.md). In the ring example the 3.75-unit cap excludes the target too. At 5 units a positive clock copies the selected channels exactly. These calculations leave the physical law of gravity open.
 
 [**R188–R191 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-25/R188-R191.md) · [Assumptions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) · [Lean coverage](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay141.md) · [Four studies with offline simulations](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/Bounded-Observer-R188-R191.zip) · [SHA-256](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/Bounded-Observer-R188-R191.zip.sha256)
+
+</details>
 
 <details>
 <summary>R182–R187 · When the clock belongs to the experiment</summary>
@@ -478,7 +499,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **12,564 public theorems and lemmas in 1,198 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **13,948 public theorems and lemmas in 1,345 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

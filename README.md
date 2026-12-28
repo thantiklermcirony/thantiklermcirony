@@ -5,18 +5,30 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R326 · 28 December 2026**
+**Ongoing research through R333 · 28 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
 <!-- observation:begin -->
-## What would a theory of everything have to show?
+## How could you tell whether you and I see the same world?
 
 **The goal is to explain the world and the observers it contains from one mathematical starting point.** Every clock, memory and measuring instrument must be possible under the laws it helps us discover. The programme asks which features of reality follow from that requirement and where an extra physical assumption still enters.
 
 [**The whole programme in one guide**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/programme-overview.md) · [The starting law](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L257) · [Assumptions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) · [Claims and failures](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md)
+
+## When every local comparison agrees
+
+**R333 · Pick any triangle on a six-by-six grid that wraps around at the edges.** Rank its three readings from low to high. Two models predict exactly the same chance for each of the six possible orders. Even the exact probabilities for every triangle, taken separately, leave the models tied.
+
+Now look at the two triangles sharing a diagonal **in the same trial**. For each, ask where its third reading falls relative to the two shared readings. Below both, between them or above both? In one model the answers differ with probability **11/18**. In the other they **never** differ.
+
+[**Try the comparison**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R333/index.html) · [Read R333](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28c/R333.md) · [Calibrate with right angles](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28c/Inside-R333/Calibration.md) · [How a triangle enters the mathematics](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28c/R332.md) · [Can two waves share a geometry?](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/relay327/README.md)
+
+This is a calculation on two constructed worlds. To use it in ours, an observer needs a way to calibrate the readings and keep the two records together. Deriving the laws of motion that make such an observer possible remains an open problem.
+
+[**All 7 studies from R327 to R333**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28c/README.md) · [280 supporting Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay327.md) · [Reproduction checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28c/CHECKS.md) · [Browse by question](https://thantiklermcirony.github.io/bounded-observer/records.html#records327)
 
 ## Can a record reveal the law that made it?
 
@@ -32,7 +44,7 @@ Imagine trying to reconstruct the universe while living inside it. Every clock, 
 
 **The hardest question is how the observer prepares the test.** The starting theorem tells us when finite quantum matrices describe the returns. A complete account must also explain which experiments a person inside the world can build, what they can remember and how another person can check the result.
 
-[**Read the 18 new studies**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28b/README.md) · [355 supporting Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay309.md) · [Run the checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28b/CHECKS.md) · [Browse the experiments](https://thantiklermcirony.github.io/bounded-observer/records.html#records309)
+[**Read all 18 studies from R309 to R326**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28b/README.md) · [355 supporting Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay309.md) · [Run the checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28b/CHECKS.md) · [Browse the experiments](https://thantiklermcirony.github.io/bounded-observer/records.html#records309)
 
 ## Can a reader learn more by looking less often?
 
@@ -570,7 +582,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **16,275 public theorems and lemmas in 1,445 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **16,555 public theorems and lemmas in 1,465 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

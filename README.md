@@ -5,7 +5,7 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R308 · 28 December 2026**
+**Ongoing research through R326 · 28 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
@@ -17,6 +17,22 @@ Imagine trying to reconstruct the universe while living inside it. Every clock, 
 **The goal is to explain the world and the observers it contains from one mathematical starting point.** Every clock, memory and measuring instrument must be possible under the laws it helps us discover. The programme asks which features of reality follow from that requirement and where an extra physical assumption still enters.
 
 [**The whole programme in one guide**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/programme-overview.md) · [The starting law](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L257) · [Assumptions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) · [Claims and failures](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md)
+
+## Can a record reveal the law that made it?
+
+**R309–R326 · Two clocks can agree at every tick while different things happen between ticks.** Give the observer a moving switch and the final position can reveal the difference. Give the rival model an extra hidden counter and it can imitate the first two readings. The size of the apparatus and the possible preparations have become part of the question.
+
+[**Try the clock**](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R322/index.html) · [Put the switch inside](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28b/R323.md) · [See the counterexample](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28b/Inside-R323/Future.md)
+
+| What can we learn? | What changed our answer? |
+|---|---|
+| Does a familiar gravitational ratio establish the law? | [R311](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28b/R311.md) gets the ratio but also charges for a change of coordinates. That coupling fails. |
+| Does the number of possible records fix their energy? | [R324](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28b/R324.md) and [R325](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28b/R325.md) separate how many states are counted, what can be copied and what a physical switch measures. |
+| Do two readings with the same label share a history? | [R326](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28b/R326.md) tests [published trapped-ion tables](https://zenodo.org/records/7054827). Our simplest pairing assumption fails in 400 of 400 comparisons. Grouping records changes the prediction. |
+
+**The hardest question is how the observer prepares the test.** The starting theorem tells us when finite quantum matrices describe the returns. A complete account must also explain which experiments a person inside the world can build, what they can remember and how another person can check the result.
+
+[**Read the 18 new studies**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28b/README.md) · [355 supporting Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay309.md) · [Run the checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-28b/CHECKS.md) · [Browse the experiments](https://thantiklermcirony.github.io/bounded-observer/records.html#records309)
 
 ## Can a reader learn more by looking less often?
 
@@ -554,7 +570,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **15,920 public theorems and lemmas in 1,417 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **16,275 public theorems and lemmas in 1,445 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

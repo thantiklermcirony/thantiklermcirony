@@ -5,7 +5,7 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R333 · 28 December 2026**
+**Ongoing research through R362 · 29 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
@@ -17,6 +17,25 @@ Imagine trying to reconstruct the universe while living inside it. Every clock, 
 **The goal is to explain the world and the observers it contains from one mathematical starting point.** Every clock, memory and measuring instrument must be possible under the laws it helps us discover. The programme asks which features of reality follow from that requirement and where an extra physical assumption still enters.
 
 [**The whole programme in one guide**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/programme-overview.md) · [The starting law](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L257) · [Assumptions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) · [Claims and failures](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md)
+
+## What if the question is part of the experiment?
+
+**R362 · Two observers get one question each, 0 or 1.** They win if their answers differ when both questions are 1 and agree otherwise. Every pair of questions is equally likely. Does that mean the devices answering them have no advance information?
+
+In this quantum model the questions are correlated with the devices. Reverse the labels on one question before the device sees it. Neither observer sees any change in the local statistics. The difference appears when they compare notebooks.
+
+| Which labels are reversed? | Predicted win rate |
+|---|---:|
+| Neither or both | 96.23% |
+| Left only or right only | 69.04% |
+
+**The predicted difference is 27.20 percentage points** before rounding the two rates. At the same audit error, strategies using only shared classical plans reach at most 7.40 points under the stated restrictions. This is a calculation in ordinary quantum mechanics with correlated questions. The proposed trials have yet to be run.
+
+[**Try all four settings**](https://thantiklermcirony.github.io/bounded-observer/records/Draft-R362/index.html) · [Four-setting test and bounds](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/relay334/Draft-R362/Four.md) · [Separate unflipped test](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/relay334/Draft-R362/Trial.md) · [Read the draft](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/relay334/Draft-R362/README.md)
+
+**Why it matters for a theory of everything** · If the world contains both the measuring device and the person choosing the question, we need to explain what keeps them independent when an experiment requires it. [R357](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R357/index.html) tests a clock, [R360](https://thantiklermcirony.github.io/bounded-observer/records/Inside-R360/index.html) changes when the question arrives, and [R361](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/relay334/Draft-R361/README.md) asks what the observers can verify themselves.
+
+[**R334–R360 and review drafts R361–R362**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-29/README.md) · [Read in order](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/relay334/README.md) · [1,945 supporting Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay334.md) · [Reproduction checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-29/CHECKS.md) · [Browse by question](https://thantiklermcirony.github.io/bounded-observer/records.html#records334)
 
 ## When every local comparison agrees
 
@@ -582,7 +601,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **16,555 public theorems and lemmas in 1,465 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **18,500 public theorems and lemmas in 1,615 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

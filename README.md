@@ -5,7 +5,7 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Cosmology · Memory and human decisions
 
-**Ongoing research through R362 · 29 December 2026**
+**Ongoing research through R411 · 30 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
@@ -17,6 +17,22 @@ Imagine trying to reconstruct the universe while living inside it. Every clock, 
 **The goal is to explain the world and the observers it contains from one mathematical starting point.** Every clock, memory and measuring instrument must be possible under the laws it helps us discover. The programme asks which features of reality follow from that requirement and where an extra physical assumption still enters.
 
 [**The whole programme in one guide**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/programme-overview.md) · [The starting law](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L257) · [Assumptions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) · [Claims and failures](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md)
+
+## How many travellers does the law need?
+
+**R411 · Take a world where staying put has weight 100.** The founding rule asks whether every mixture of trips has a nonnegative return weight, however many identical travellers exchange destinations. The new written proof says that testing **51 travellers** would be enough in this example. Some accounts pass at 50 and fail at 51.
+
+More generally, for a known positive integer weight N, the sharp order is **ceiling(N/2) + 1**. The test still ranges over every finite mixture of journeys. [The classification](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-30/Draft-R411/Weights.md) and [the stopping rule](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-30/Draft-R411/Cutoff.md) await independent review. [Lean checks specific steps](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-30/Draft-R411/Pair.lean). [R410 proves a separate four-way comparison directly from the founding law in Lean](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-30/Draft-R410/Routes.lean).
+
+## What should a computer remember?
+
+A moving average should forget a huge value once it leaves the window. A scheduler should remember a reservation when capacity changes. Both examples ask the same question as the physics. **Can two different histories be treated as identical for every allowed next operation?**
+
+[**Run the two examples**](https://github.com/thantiklermcirony/bounded-observer/blob/main/branches/computing/memory.py) · [25 public proposals across 21 repositories](https://github.com/thantiklermcirony/bounded-observer/blob/main/branches/computing/README.md) · [R42 · Earlier work on memory](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/measure-2026-12-24/R42/README.md)
+
+All 25 proposals were open at the 30 December check. The computing branch records the test, the proposed change and the status of each submission. These are software checks. The question of which laws nature implements remains open.
+
+[**R363–R411 · 49 studies in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-30/README.md) · [Explore the studies](https://thantiklermcirony.github.io/bounded-observer/records.html#records363) · [1,159 Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay363.md) · [Reproduction guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-30/CHECKS.md) · [Where the whole programme stands](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/programme-overview.md)
 
 ## What if the question is part of the experiment?
 
@@ -601,7 +617,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**415 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **18,500 public theorems and lemmas in 1,615 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **19,659 public theorems and lemmas in 1,752 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

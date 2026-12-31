@@ -5,11 +5,11 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Mathematical biology · Memory and human decisions
 
-**Ongoing research through R500 · 31 December 2026**
+**Ongoing research through R545 · 1 January 2027**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
 
-[**Explore the studies**](https://thantiklermcirony.github.io/bounded-observer/records500.html) · [Programme map](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/programme-overview.md) · [For referees](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) · [Proof index](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [Machine-readable guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/llms.txt)
+[**Explore the studies**](https://thantiklermcirony.github.io/bounded-observer/records545.html) · [Programme map](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/programme-overview.md) · [For referees](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) · [Proof index](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [Machine-readable guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/llms.txt)
 
 ## What has to survive the next observation?
 
@@ -22,6 +22,29 @@ The lists 1, 2, 3 and 3, 2, 1 have the same mean. Drop the oldest number and app
 [**Read the exact law**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L107) · [Where the size comes from](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L215) · [Lean proof in both directions](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L257) · [Prior work](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/REVIEWER_GUIDE.md)
 
 Composition, reversal, complex weights and the exchange tests are assumptions. A laboratory clock, a spatial geometry and a particular set of particles each require further arguments. [What follows and what remains open](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md).
+
+## R545 · When do two observers have to agree about tomorrow?
+
+A device takes one step at a time. Two people compare what happens when they apply a probe before and after a wait. Both record how often the order matters. One also compares paths of **different lengths**.
+
+The first notebook can fit any finite sequence of later answers if the size of the device is unrestricted. The second can settle a future question exactly. In [one example](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-01/Draft-R545/Paths.md), the record ends at count two. **Every compatible device gives 50% disagreement at count three. At count four, any rate from 0% to 100% is possible.**
+
+The argument identifies what it takes for the entire future of this test to be fixed. It assumes repeatable reversible operations, a stable source and exact comparisons with controlled relative phase. A separate experiment would test a prediction from finite samples. The results so far are mathematical and computational.
+
+[**Try the device**](https://thantiklermcirony.github.io/bounded-observer/records545/R545.html) · [Plain-language overview](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-01/Where-we-stand-R545.md) · [Exact interval](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-01/Draft-R545/Interval.md) · [Proposed test](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-01/Draft-R545/Validation.md) · [What Lean checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-01/Draft-R545/README.md)
+
+## Featured hypothesis · Can recovery predict the time left for rescue?
+
+**[Finite rescue windows in NRF2-active cancer: an exact relation between recovery and commitment](https://thantiklermcirony.github.io/bounded-observer/rescue-window.html)**
+
+Daniel John Murray · Accepted for publication in *Advances in Redox Research* · 29 December 2026
+
+How quickly a cell recovers from a small disturbance may tell us how long rescue remains possible under greater stress. The paper derives a bound from one matched recovery rate. Under stronger assumptions, three rates give a specific forecast. The test is whether that forecast holds for durable recovery in cells.
+
+[**Illustrated article**](https://thantiklermcirony.github.io/bounded-observer/rescue-window.html) · [Exact result and assumptions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/finite-rescue-windows.md) · [Lean proof](https://github.com/thantiklermcirony/bounded-observer/blob/main/formal/RescueWindow.lean#L269) · [Earlier preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7427059)
+
+<details>
+<summary>Earlier highlight · What can a late answer change?</summary>
 
 ## R500 · What is an answer worth after the guess?
 
@@ -37,15 +60,7 @@ In our four-site quantum model their lasting advantages have the same **scaling*
 
 [**Try the two readers**](https://thantiklermcirony.github.io/bounded-observer/records500/R500.html) · [Inspect the calculation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/Draft-R500/renewal.txt) · [What Lean checked](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/Draft-R500/Kernels.md)
 
-## Featured hypothesis · Can recovery predict the time left for rescue?
-
-**[Finite rescue windows in NRF2-active cancer: an exact relation between recovery and commitment](https://thantiklermcirony.github.io/bounded-observer/rescue-window.html)**
-
-Daniel John Murray · Accepted for publication in *Advances in Redox Research* · 29 December 2026
-
-How quickly a cell recovers from a small disturbance may tell us how long rescue remains possible under greater stress. The paper derives a bound from one matched recovery rate. Under stronger assumptions, three rates give a specific forecast. The test is whether that forecast holds for durable recovery in cells.
-
-[**Illustrated article**](https://thantiklermcirony.github.io/bounded-observer/rescue-window.html) · [Exact result and assumptions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/finite-rescue-windows.md) · [Lean proof](https://github.com/thantiklermcirony/bounded-observer/blob/main/formal/RescueWindow.lean#L269) · [Earlier preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7427059)
+</details>
 
 ## Where the work reaches
 
@@ -56,9 +71,13 @@ How quickly a cell recovers from a small disturbance may tell us how long rescue
 
 ## Read or reproduce the evidence
 
+[**R501–R545 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-01/R501-R545.md) · [Reproduce the checks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-01/CHECKS.md) · [Study index](https://github.com/thantiklermcirony/bounded-observer/blob/main/registry/studies-R501-R545.json) · [Proof guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/relay501.md) · [Reading notes](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) · [Review ZIP](https://github.com/thantiklermcirony/bounded-observer/raw/main/papers/Bounded-Observer-R501-R545-review.zip)
+
+The 45 new studies include 39 interactive models and 12 PDFs. The [latest verification record](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-01/R545-replay.txt) covers 22 Lean statements and eight numerical transcripts. The full arguments about which future probabilities are attainable remain written proofs.
+
 [**R452–R500 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/R452-R500.md) · [Replay instructions](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/CHECKS.md) · [R412–R500 study index](https://github.com/thantiklermcirony/bounded-observer/blob/main/registry/studies-R412-R500.json) · [Claims and failed tests](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Full website](https://thantiklermcirony.github.io/bounded-observer/)
 
-The 49 new studies include 1,201 named Lean reports and 291 calculation transcripts. These counts describe proof components and checks. The wider physical arguments remain open to review. A derivation of one universal dynamics, particle content, constants, cosmological history, life and subjective experience is still outstanding.
+Those 49 earlier studies include 1,201 named Lean reports and 291 calculation transcripts. These counts describe proof components and checks. The wider physical arguments remain open to review. A derivation of one universal dynamics, particle content, constants, cosmological history, life and subjective experience is still outstanding.
 
 <details>
 <summary>Earlier studies, branch guides and research record through R451</summary>
@@ -782,7 +801,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**502 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **21,397 public theorems and lemmas in 1,945 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **22,676 public theorems and lemmas in 2,100 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 

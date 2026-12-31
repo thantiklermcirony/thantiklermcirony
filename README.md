@@ -5,9 +5,37 @@
 **Daniel John Murray · Independent researcher · Melbourne, Australia**<br>
 Mathematical physics · Quantum information · Mathematical biology · Memory and human decisions
 
-**Ongoing research through R451 · 30 December 2026**
+**Ongoing research through R500 · 31 December 2026**
 
 Imagine trying to reconstruct the universe while living inside it. Every clock, experiment and memory you use must be made from the same world you are trying to explain. **What follows from that constraint?**
+
+[**Explore the studies**](https://thantiklermcirony.github.io/bounded-observer/records500.html) · [Programme map](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/programme-overview.md) · [For referees](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) · [Proof index](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [Machine-readable guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/llms.txt)
+
+## What has to survive the next observation?
+
+The lists 1, 2, 3 and 3, 2, 1 have the same mean. Drop the oldest number and append 4. The new means are 3 and 7/3. If you kept only the mean, **you cannot tell which answer is right**. What a record must preserve depends on what you will ask it to do.
+
+## The first theorem
+
+**The first result is an equivalence.** Start with trips that can be joined and reversed, an identity trip and complex weights for returns. Require positivity for every finite mixture of journeys with identical travellers exchanging endpoints. This holds **if and only if** finite complex matrices reproduce every return by their traces. Joining trips multiplies their matrices, staying put gives the identity, and reversing a trip takes the conjugate transpose. The matrix size is derived. It equals the weight of staying put.
+
+[**Read the exact law**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L107) · [Where the size comes from](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L215) · [Lean proof in both directions](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/formal/InsideKernel/Law.lean#L257) · [Prior work](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/one-law-2026-12-17/REVIEWER_GUIDE.md)
+
+Composition, reversal, complex weights and the exchange tests are assumptions. A laboratory clock, a spatial geometry and a particular set of particles each require further arguments. [What follows and what remains open](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md).
+
+## R500 · What is an answer worth after the guess?
+
+Each reader guesses a fresh sign, equally likely to be + or −. One reader learns the truth once in a hundred trials on average. Another gets a hint every time, right 55% of the time for either sign. Both must guess first. What can each do with one qubit and a notebook?
+
+In our four-site quantum model their lasting advantages have the same **scaling**, though their accuracies can differ. The controlling quantity is how strongly the report predicts the sign, measured by the mean square of the posterior sign. The rare reports give 0.01 × 1². The hints give (0.55 − 0.45)². Both equal 0.01. The report helps correct the state left in the instrument. The next sign is independent.
+
+| Which reports arrive? | Best long-run expected accuracy in this model |
+|---|---|
+| No information about the answer | [50%](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/Draft-R494/Rate.md) |
+| The correct sign after each guess | [Between 68.88208% and 68.88216%](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/Draft-R495/Certificate.md) |
+| A fixed independently sampled reporting channel | [Upper and lower bounds of matching order](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/Draft-R500/Feedback.md) |
+
+[**Try the two readers**](https://thantiklermcirony.github.io/bounded-observer/records500/R500.html) · [Inspect the calculation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/Draft-R500/renewal.txt) · [What Lean checked](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/Draft-R500/Kernels.md)
 
 ## Featured hypothesis · Can recovery predict the time left for rescue?
 
@@ -18,6 +46,22 @@ Daniel John Murray · Accepted for publication in *Advances in Redox Research* �
 How quickly a cell recovers from a small disturbance may tell us how long rescue remains possible under greater stress. The paper derives a bound from one matched recovery rate. Under stronger assumptions, three rates give a specific forecast. The test is whether that forecast holds for durable recovery in cells.
 
 [**Illustrated article**](https://thantiklermcirony.github.io/bounded-observer/rescue-window.html) · [Exact result and assumptions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/finite-rescue-windows.md) · [Lean proof](https://github.com/thantiklermcirony/bounded-observer/blob/main/formal/RescueWindow.lean#L269) · [Earlier preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7427059)
+
+## Where the work reaches
+
+* **Quantum references.** [A uniform estimate](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/Draft-R496/Uniform.md) and [a direct proof](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/Draft-R497/Direct.md) constrain what a nearly unchanged reference can supply. [A three-level counterexample](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/Draft-R498/Power.md) shows why one exponent cannot cover all reference sizes.
+* **Motion and gravity.** [Trace the extra assumptions](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) behind the move from records to clocks, geometry and gravitational equations.
+* **Scientific computing.** [Software cases and their status](https://github.com/thantiklermcirony/bounded-observer/blob/main/branches/computing/README.md) show where keeping a record can corrupt later answers.
+* **Human observation.** [The recoverability lab](https://github.com/thantiklermcirony/bounded-observer/blob/main/branches/ida/README.md) studies which distinctions a person or device could recover. Subjective experience remains open.
+
+## Read or reproduce the evidence
+
+[**R452–R500 in order**](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/R452-R500.md) · [Replay instructions](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2026-12-31/CHECKS.md) · [R412–R500 study index](https://github.com/thantiklermcirony/bounded-observer/blob/main/registry/studies-R412-R500.json) · [Claims and failed tests](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Full website](https://thantiklermcirony.github.io/bounded-observer/)
+
+The 49 new studies include 1,201 named Lean reports and 291 calculation transcripts. These counts describe proof components and checks. The wider physical arguments remain open to review. A derivation of one universal dynamics, particle content, constants, cosmological history, life and subjective experience is still outstanding.
+
+<details>
+<summary>Earlier studies, branch guides and research record through R451</summary>
 
 [**Explore the research**](https://thantiklermcirony.github.io/bounded-observer/) · [Papers in order](https://thantiklermcirony.github.io/bounded-observer/records.html) · [Search the new proofs](https://thantiklermcirony.github.io/bounded-observer/records.html#find) · [Repository](https://github.com/thantiklermcirony/bounded-observer)
 
@@ -738,7 +782,7 @@ The first and last devices agree on the signal. The control input tells them apa
 
 [**502 registered claims and their evidence**](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/claims.md) · [Complete Lean proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) · [306 Lean files in the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/PROOFS.md) · [Reproduce R16–R22](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/memory-2026-12-23/README.md) · [Check the 22 December collection](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/records-2026-12-22/CHECKS.md)
 
-The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **20,196 public theorems and lemmas in 1,829 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
+The [proof directory](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/README.md) indexes **21,397 public theorems and lemmas in 1,945 Lean files**, including supporting steps. [R128–R140](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/signal.md) add 655 entries. [R117–R127](https://github.com/thantiklermcirony/bounded-observer/blob/main/proofs/holding.md) add 945 statements with saved compiler reports. The models and experiments have separate checks.
 
 The aim is a single mathematical account of the observer and the world it observes. The theory still needs a physical rule selecting the interactions, particle content and constants of our universe. The emergence of life and subjective experience is open. Independent scrutiny is welcome.
 
@@ -858,5 +902,7 @@ Engineering contributions and their individual review records · [Ray Serve](htt
 </details>
 
 ---
+
+</details>
 
 **Daniel John Murray** · Independent researcher · Melbourne, Australia · [ORCID](https://orcid.org/0009-0005-1794-5945) · [Authorship and research record](https://github.com/thantiklermcirony/bounded-observer#research-record)

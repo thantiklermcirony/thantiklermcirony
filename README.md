@@ -3,9 +3,15 @@
 **Independent researcher · Melbourne, Australia**<br>
 Mathematical physics, finite records and scientific software
 
-**What can an observer safely forget?** Two possible laws can give the same reading every time you repeat an experiment. Change one bit and they disagree. I study how an observer inside a physical system could discover that difference.
+**What can an observer learn from a clock and a flashing light?** I study which records let someone inside a physical system distinguish two possible laws. The latest example needs just one more tick.
 
-[**The Bounded Observer**](https://github.com/thantiklermcirony/bounded-observer) · [Read R572](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/scales-2027-01-02/Draft-R572/paper/One-Scale-Per-Vertex.pdf) · [Read R571](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/marks-2027-01-02/Draft-R571/paper/The-Missing-Record.pdf) · [Try R570](https://thantiklermcirony.github.io/bounded-observer/records570.html) · [Search the Lean proofs](https://thantiklermcirony.github.io/bounded-observer/proofs.html)
+[**The Bounded Observer**](https://github.com/thantiklermcirony/bounded-observer) · [Five ticks](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/returns-2027-01-02/Draft-R574/paper/Five-Ticks.pdf) · [Four bits and a ruler](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/returns-2027-01-02/Draft-R573/paper/Four-Bits-and-a-Ruler.pdf) · [Search the Lean proofs](https://thantiklermcirony.github.io/bounded-observer/proofs.html)
+
+## [What returns reveal · R573–R574](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/returns-2027-01-02/README.md)
+
+A quantum monitor and a reversible walk can agree on all 16 four-tick records. At a weak setting the chance of five silent ticks is **11.86%** in the monitor and **12.11%** in a closest reversible walk. [See the calculation](https://thantiklermcirony.github.io/bounded-observer/#five-ticks) or [inspect the matching alternative](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/returns-2027-01-02/Draft-R574/Sharp.md).
+
+The test applies to passive detectors on finite time-homogeneous chains with detailed balance. More general [classical machines](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/returns-2027-01-02/Draft-R574/Memory.md) can reproduce every finite horizon. Four circuits passed ideal simulation. The [hardware experiment](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/returns-2027-01-02/Draft-R574/Run.md) is proposed.
 
 ## [R572 · One scale per vertex](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/scales-2027-01-02/README.md)
 
@@ -21,12 +27,17 @@ Two sets of readings both average to zero. **The clue is which readings belong t
 
 [See the calculation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/marks-2027-01-02/Draft-R571/Dressing.md) · [Inspect the simulation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/marks-2027-01-02/Draft-R571/samples.txt) · [Browse R554–R570](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-02/R554-R570.md)
 
+[Read the R571 paper](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/marks-2027-01-02/Draft-R571/paper/The-Missing-Record.pdf)
+
 ## Can the world supply its own clock?
+
+[Try the R570 clock experiment](https://thantiklermcirony.github.io/bounded-observer/records570.html)
 
 In [R570](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-02/Draft-R570/README.md), one mathematical count describes how many messages a reader can distinguish and how much initialized quantum memory it could use instead. The written result assumes particular controls and fluctuations. With extra access, the model has room for a clock and two records. [What makes the clock run?](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-02/Draft-R570/Clock.md) That part remains open.
 
 ## What changed in real software?
 
+* **NASA fmdtools** · Two proposed corrections preserve a [small sampling probability](https://github.com/nasa/fmdtools/pull/442) and a [product of density factors](https://github.com/nasa/fmdtools/pull/443) that could vanish in intermediate calculations. Both are open for review.
 * **NASA SMCPy** · Adding an intermediate step changed a controlled estimate from 1 to 0. [Run the arithmetic](https://github.com/thantiklermcirony/bounded-observer/blob/main/branches/computing/weight_recovery.py) or review [the proposed correction](https://github.com/nasa/SMCPy/pull/58).
 * **RxPY** · [Merged #945](https://github.com/ReactiveX/RxPY/pull/945) updates the queue used when comparing sequences.
 * **Graphiti** · [An upstream port](https://github.com/getzep/graphiti/commit/22731bddfd23362df6032544d37c2af52d8cfa81) preserves separate time intervals for repeated facts.

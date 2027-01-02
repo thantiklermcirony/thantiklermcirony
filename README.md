@@ -5,7 +5,13 @@ Mathematical physics, finite records and scientific software
 
 **What can an observer safely forget?** Two possible laws can give the same reading every time you repeat an experiment. Change one bit and they disagree. I study how an observer inside a physical system could discover that difference.
 
-[**The Bounded Observer**](https://github.com/thantiklermcirony/bounded-observer) · [Try R570](https://thantiklermcirony.github.io/bounded-observer/records570.html) · [17 new studies and five papers](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-02/R554-R570.md) · [Search the Lean proofs](https://thantiklermcirony.github.io/bounded-observer/proofs.html)
+[**The Bounded Observer**](https://github.com/thantiklermcirony/bounded-observer) · [Read the five-page paper](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/marks-2027-01-02/Draft-R571/paper/The-Missing-Record.pdf) · [Try R570](https://thantiklermcirony.github.io/bounded-observer/records570.html) · [Search the Lean proofs](https://thantiklermcirony.github.io/bounded-observer/proofs.html)
+
+## [R571 · The missing record](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/marks-2027-01-02/README.md)
+
+Two sets of readings both average to zero. **The clue is which readings belong together.** In a finite quantum model, the paired readings can reveal an interaction that leaves the entire energy spectrum unchanged. That comparison requires calibrated instruments and a record of the conditions shared by each pair.
+
+[See the calculation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/marks-2027-01-02/Draft-R571/Dressing.md) · [Inspect the simulation](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/marks-2027-01-02/Draft-R571/samples.txt) · [Browse R554–R570](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-02/R554-R570.md)
 
 ## Can the world supply its own clock?
 

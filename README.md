@@ -3,11 +3,21 @@
 **Independent researcher · Melbourne, Australia**<br>
 Mathematical physics, finite records and scientific software
 
-**Can tomorrow change yesterday’s average?** Adding a missing value changed an answer a rolling-mean routine had already calculated. A contributor caught it in our first patch. We reproduced it in 11,696 of 48,128 synthetic checks and brought that count to zero in [the revision now under review](https://github.com/pydata/bottleneck/pull/646).
+**What can an observer safely forget?** Two possible laws can give the same reading every time you repeat an experiment. Change one bit and they disagree. I study how an observer inside a physical system could discover that difference.
 
-That question motivates **[The Bounded Observer](https://github.com/thantiklermcirony/bounded-observer)**. I study what people and instruments inside a physical system can infer from incomplete records. What can we forget safely? What would we have to measure again?
+[**The Bounded Observer**](https://github.com/thantiklermcirony/bounded-observer) · [Try R570](https://thantiklermcirony.github.io/bounded-observer/records570.html) · [17 new studies and five papers](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-02/R554-R570.md) · [Search the Lean proofs](https://thantiklermcirony.github.io/bounded-observer/proofs.html)
 
-[**Try a 30-second experiment**](https://thantiklermcirony.github.io/bounded-observer/records553.html) · [Explore the research](https://thantiklermcirony.github.io/bounded-observer/) · [See the software contributions](https://github.com/thantiklermcirony/bounded-observer/blob/main/branches/computing/Contributions.md)
+## Can the world supply its own clock?
+
+In [R570](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-02/Draft-R570/README.md), one mathematical count describes how many messages a reader can distinguish and how much initialized quantum memory it could use instead. The written result assumes particular controls and fluctuations. With extra access, the model has room for a clock and two records. [What makes the clock run?](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/relay-2027-01-02/Draft-R570/Clock.md) That part remains open.
+
+## What changed in real software?
+
+* **NASA SMCPy** · Adding an intermediate step changed a controlled estimate from 1 to 0. [Run the arithmetic](https://github.com/thantiklermcirony/bounded-observer/blob/main/branches/computing/weight_recovery.py) or review [the proposed correction](https://github.com/nasa/SMCPy/pull/58).
+* **RxPY** · [Merged #945](https://github.com/ReactiveX/RxPY/pull/945) updates the queue used when comparing sequences.
+* **Graphiti** · [An upstream port](https://github.com/getzep/graphiti/commit/22731bddfd23362df6032544d37c2af52d8cfa81) preserves separate time intervals for repeated facts.
+
+[**2 January 2027 contribution register**](https://github.com/thantiklermcirony/bounded-observer/blob/main/branches/computing/2027-01-02.md) · [Earlier reports and replications](https://github.com/thantiklermcirony/bounded-observer/blob/main/branches/computing/Contributions.md)
 
 ## [Five tests you can run](https://github.com/thantiklermcirony/bounded-observer/blob/main/branches/computing/five-tests/README.md)
 
@@ -24,6 +34,6 @@ Both proposals are under review. The guide also contains offline OpenAI and Anth
 | [Scientific software](https://github.com/fsspec/filesystem_spec/pull/2708) | Two contributors independently tested what happens when file reads return fewer bytes than requested. [A separate timestamp report](https://github.com/fastavro/fastavro/issues/974) led to a [merged fix by GlidedWizard](https://github.com/fastavro/fastavro/pull/977). |
 | [Finite rescue windows](https://thantiklermcirony.github.io/bounded-observer/rescue-window.html) | My article on recovery and commitment in NRF2-active cancer was accepted by *Advances in Redox Research*. The biological prediction awaits testing. |
 
-I develop this work with AI assistance. The [evidence guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) separates formal proofs, physical assumptions and proposed experiments.
+I develop this work with AI assistance. See [prior work on reconstruction](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/reconstruction-prior-work.md). The [evidence guide](https://github.com/thantiklermcirony/bounded-observer/blob/main/docs/assumptions.md) separates formal proofs, physical assumptions and proposed experiments.
 
 **Follow me here** for new experiments you can run, corrections from reviewers and open-source fixes. If you can break an assumption or reproduce a result, [bring the smallest example](https://github.com/thantiklermcirony/bounded-observer/issues).

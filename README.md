@@ -5,7 +5,15 @@ Mathematical physics, finite records and scientific software
 
 **What can an observer safely forget?** Two possible laws can give the same reading every time you repeat an experiment. Change one bit and they disagree. I study how an observer inside a physical system could discover that difference.
 
-[**The Bounded Observer**](https://github.com/thantiklermcirony/bounded-observer) · [Read the five-page paper](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/marks-2027-01-02/Draft-R571/paper/The-Missing-Record.pdf) · [Try R570](https://thantiklermcirony.github.io/bounded-observer/records570.html) · [Search the Lean proofs](https://thantiklermcirony.github.io/bounded-observer/proofs.html)
+[**The Bounded Observer**](https://github.com/thantiklermcirony/bounded-observer) · [Read R572](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/scales-2027-01-02/Draft-R572/paper/One-Scale-Per-Vertex.pdf) · [Read R571](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/marks-2027-01-02/Draft-R571/paper/The-Missing-Record.pdf) · [Try R570](https://thantiklermcirony.github.io/bounded-observer/records570.html) · [Search the Lean proofs](https://thantiklermcirony.github.io/bounded-observer/proofs.html)
+
+## [R572 · One scale per vertex](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/scales-2027-01-02/README.md)
+
+Change the connections in a web. How many ways can the gravitational action increase? **In one test, 223 adjustable edges gave just ten rising directions.** There were eleven vertices and one uniform scale that left every angle alone.
+
+The [proposed proof](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/scales-2027-01-02/Draft-R572/Global.md) gives the count for flat periodic triangulations in three dimensions and strict Delaunay triangulations in four. It also [predicts what two readings retain](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/scales-2027-01-02/Draft-R572/Contour.md) when the rest of the web is hidden under a specified Gaussian rule. The geometry is an input. The proof is open for independent review.
+
+[Five-page paper](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/scales-2027-01-02/Draft-R572/paper/One-Scale-Per-Vertex.pdf) · [Reproduce the calculations](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/scales-2027-01-02/Draft-R572/README.md) · [17 supporting Lean statements](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/scales-2027-01-02/Draft-R572/Index.lean)
 
 ## [R571 · The missing record](https://github.com/thantiklermcirony/bounded-observer/blob/main/papers/marks-2027-01-02/README.md)
 
